@@ -102,6 +102,10 @@ import UIKit
             if device == "iphone", shot.name == "purchase" {
                 try #require(screen.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent("iap-review.png"))
             }
+            // The bare screens also feed the App Store video (appstore/video/public/shot-*.jpg).
+            if device == "iphone", ["result-url", "history", "create"].contains(shot.name) {
+                try #require(screen.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-iphone-\(shot.name).png"))
+            }
             let frame = StoreFrame(headline: shot.headline, subline: shot.subline, screen: screen,
                                    device: device == "ipad" ? .ipad : .iphone, size: size)
             let image = try await render(frame, size: size, scale: scale, in: scene)

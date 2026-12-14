@@ -113,8 +113,6 @@ def main():
             patch("appStoreVersionLocalizations", version_locs[locale]["id"], version_locs[locale]["attributes"], wanted,
                   f"versionLocalization {locale}")
         else:
-            # A language's first version has no "What's New" (App Store Connect rejects it there).
-            wanted.pop("whatsNew", None)
             call("POST", "/v1/appStoreVersionLocalizations", {"data": {"type": "appStoreVersionLocalizations",
                  "attributes": {"locale": locale, **wanted},
                  "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": version["id"]}}}}})

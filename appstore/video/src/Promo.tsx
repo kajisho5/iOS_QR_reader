@@ -5,6 +5,7 @@ import { Phone, type Slide } from "./components/Phone";
 import { BRAND, T, camera, ease, linear, mix, mixBox, shape, type Box } from "./timeline";
 
 type Layout = "header" | "search";
+export type Lang = "ja" | "en";
 
 /** Sizes in px (both compositions are 3840 wide). docs/design/appstore/VIDEO.md §5, storyboard-v2-*.svg. */
 const LAYOUTS = {
@@ -24,21 +25,43 @@ const LAYOUTS = {
     icon: { x: 1920, y: 1000, size: 600 },
     name: { top: 1440, size: 220, sub: 110 },
   },
+};
+
+type Copy = { at: number; out: number; lines: string[]; sub?: string };
+type Words = { copy: Copy[]; name: string; tagline: string; screens: { url: string; history: string; create: string } };
+
+/** The words (docs/design/appstore/VIDEO.md §2; English: docs/DESIGN_1.4.md). */
+const TEXT: Record<Lang, Words> = {
+  ja: {
+    copy: [
+      { at: T.result, out: T.noExtras, lines: ["かざすだけ。"] },
+      { at: T.noExtras, out: T.oneTime, lines: ["余計なものは、", "入れていない。"], sub: "広告も、アクセス解析も。" },
+      { at: T.oneTime, out: T.onDevice, lines: ["毎月の支払いは、", "いらない。"], sub: "必要なら、一度買うだけ。" },
+      { at: T.onDevice, out: T.flood + 2, lines: ["読んだ中身は、", "どこにも送らない。"], sub: "ぜんぶ、この iPhone の中で。" },
+    ],
+    name: "誠実QRリーダー",
+    tagline: "ちゃんと、読むだけ。",
+    screens: { url: "shot-02-result-url.jpg", history: "shot-01-history.jpg", create: "shot-04-create.jpg" },
+  },
+  en: {
+    copy: [
+      { at: T.result, out: T.noExtras, lines: ["Just point it."] },
+      { at: T.noExtras, out: T.oneTime, lines: ["Nothing extra", "inside."], sub: "No ads. No analytics." },
+      { at: T.oneTime, out: T.onDevice, lines: ["No monthly", "payments."], sub: "If you need more, pay once." },
+      { at: T.onDevice, out: T.flood + 2, lines: ["What you scan", "goes nowhere."], sub: "It all stays on this iPhone." },
+    ],
+    name: "Honest QR Reader",
+    tagline: "It just reads. Honestly.",
+    screens: { url: "shot-en-result-url.jpg", history: "shot-en-history.jpg", create: "shot-en-create.jpg" },
+  },
 } as const;
-
-const COPY = [
-  { at: T.result, out: T.noExtras, lines: ["かざすだけ。"] },
-  { at: T.noExtras, out: T.oneTime, lines: ["余計なものは、", "入れていない。"], sub: "広告も、アクセス解析も。" },
-  { at: T.oneTime, out: T.onDevice, lines: ["毎月の支払いは、", "いらない。"], sub: "必要なら、一度買うだけ。" },
-  { at: T.onDevice, out: T.flood + 2, lines: ["読んだ中身は、", "どこにも送らない。"], sub: "ぜんぶ、この iPhone の中で。" },
-];
-
-const SCREENS = { url: "shot-02-result-url.jpg", history: "shot-01-history.jpg", create: "shot-04-create.jpg" };
 const PHONE_RATIO = 0.4795; // body width / height
 const ICON_RADIUS = 0.2237; // squircle corner radius / size
 
 /** Everything that moves, on a transparent background (the background is drawn outside the motion blur; see Root). */
-export const Promo = ({ layout }: { layout: Layout }) => {
+export const Promo = ({ layout, lang = "ja" }: { layout: Layout; lang?: Lang }) => {
+  const COPY = TEXT[lang].copy;
+  const SCREENS = TEXT[lang].screens;
   const f = useCurrentFrame();
   const { width: W, height: H } = useVideoConfig();
   const L = LAYOUTS[layout];
@@ -167,7 +190,7 @@ export const Promo = ({ layout }: { layout: Layout }) => {
           outAt={c.out}
         />
       ))}
-      <MaskedLines x={W / 2} top={L.name.top} lines={["誠実QRリーダー"]} sub="ちゃんと、読むだけ。" size={L.name.size} subSize={L.name.sub} inAt={T.name} outAt={T.dive - 2} sink />
+      <MaskedLines x={W / 2} top={L.name.top} lines={[TEXT[lang].name]} sub={TEXT[lang].tagline} size={L.name.size} subSize={L.name.sub} inAt={T.name} outAt={T.dive - 2} sink />
     </AbsoluteFill>
   );
 };

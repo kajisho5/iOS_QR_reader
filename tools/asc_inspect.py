@@ -32,11 +32,12 @@ def safe(path, **query):
 def main():
     app = call("GET", "/v1/apps", **{"filter[bundleId]": os.environ["BUNDLE_ID"]})["data"][0]
     show("app", {k: v for k, v in app["attributes"].items()})
-    info = call("GET", f"/v1/apps/{app['id']}/appInfos")["data"][0]
-    show("appInfo", attrs({"data": info}))
-    for rel in ("primaryCategory", "secondaryCategory", "ageRatingDeclaration"):
-        show(f"appInfo.{rel}", attrs(safe(f"/v1/appInfos/{info['id']}/{rel}")))
-    show("appInfoLocalizations", attrs(safe(f"/v1/appInfos/{info['id']}/appInfoLocalizations")))
+    # Once an update exists there are two app infos: the live one and the one being prepared.
+    for info in call("GET", f"/v1/apps/{app['id']}/appInfos")["data"]:
+        show("appInfo", attrs({"data": info}))
+        for rel in ("primaryCategory", "secondaryCategory", "ageRatingDeclaration"):
+            show(f"appInfo.{rel}", attrs(safe(f"/v1/appInfos/{info['id']}/{rel}")))
+        show("appInfoLocalizations", attrs(safe(f"/v1/appInfos/{info['id']}/appInfoLocalizations")))
     versions = call("GET", f"/v1/apps/{app['id']}/appStoreVersions")["data"]
     for v in versions:
         show(f"version {v['attributes'].get('versionString')}", attrs({"data": v}))

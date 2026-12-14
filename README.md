@@ -80,6 +80,8 @@ Mac なしで GitHub Actions からビルド・署名・TestFlight 送信を行�
 - 本文は `site/src/content/`（`privacy.ts` / `terms.ts` / `faq.ts` / `site.ts`）。改定したら `enactedOn` / `updatedOn` を更新する。
 - 問い合わせ先メールアドレスは `site.ts` の `contactEmail`。App Store 公開後は `appStoreURL` を入れると「App Store でダウンロード」に変わる。
 - 確認とデプロイ: `cd site && npm ci && npm run build`（CI でも PR ごとにビルド）→ `npx wrangler deploy`（`CLOUDFLARE_API_TOKEN` が必要）。
+  - クラウドの Claude Code セッションでは、環境変数 `CLOUDFLARE_API_TOKEN` が最初から入っているので、そのまま `npx wrangler deploy` できる。main にマージしても自動では公開されないので、`site/` を変えたら毎回デプロイする。
+  - デプロイの記録：2026-12-14 に 1.4 の英語ページ（/en/）を公開（Version ID 046360ca）。同日、Next.js 16.5.1 に上げて再デプロイ（6adede98）。
 
 ## App Store の掲載情報（API で管理）
 
