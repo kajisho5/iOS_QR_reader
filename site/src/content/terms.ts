@@ -1,7 +1,7 @@
 import { externalLinks } from "./site";
-import type { LegalDoc } from "./types";
+import type { Lang, LegalDoc } from "./types";
 
-export const terms: LegalDoc = {
+const ja: LegalDoc = {
   title: "利用規約",
   description: "誠実QRリーダーの利用規約です。Pro（買い切り）の扱いや免責事項について定めます。",
   enactedOn: "2026-10-24",
@@ -60,3 +60,65 @@ export const terms: LegalDoc = {
     },
   ],
 };
+
+const en: LegalDoc = {
+  title: "Terms of Use",
+  description: "The terms of use for Honest QR Reader, including Pro (one-time purchase) and disclaimers.",
+  enactedOn: "2026-10-24",
+  updatedOn: "2026-12-14",
+  lead: "Please read these terms before using the app. By using the app, you agree to them. This is a translation; if it differs from the Japanese version, the Japanese version prevails.",
+  sections: [
+    {
+      id: "scope",
+      heading: "Scope",
+      blocks: [
+        { kind: "p", text: "These terms apply to your use of Honest QR Reader (\"the app\"), together with Apple's Standard License Agreement (EULA)." },
+        { kind: "link", text: "Apple Standard License Agreement (EULA)", href: externalLinks.appleEula },
+      ],
+    },
+    {
+      id: "pro",
+      heading: "Pro (one-time purchase)",
+      blocks: [
+        {
+          kind: "list",
+          items: [
+            "Buy once and use it on devices signed in with the same Apple Account. Nothing renews.",
+            "After changing devices or reinstalling, tap Restore Purchase in Settings to use it again.",
+            "Refunds follow Apple's procedures.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "content",
+      heading: "What you scan",
+      blocks: [{ kind: "p", text: "We do not guarantee that the content of a code (such as a URL) is safe. Check what is shown before you open it." }],
+    },
+    {
+      id: "prohibited",
+      heading: "Prohibited uses",
+      blocks: [{ kind: "list", items: ["Using the app for unlawful purposes", "Modifying, reverse engineering or redistributing the app"] }],
+    },
+    {
+      id: "disclaimer",
+      heading: "Disclaimer",
+      blocks: [
+        { kind: "p", text: "Except in cases of intent or gross negligence, the developer is not liable for damages arising from use of the app." },
+        { kind: "p", text: "The app may change or be discontinued without notice." },
+      ],
+    },
+    {
+      id: "changes",
+      heading: "Changes to these terms",
+      blocks: [{ kind: "p", text: "If these terms change, we will post the new version on this page with its update date." }],
+    },
+    {
+      id: "law",
+      heading: "Governing law",
+      blocks: [{ kind: "p", text: "These terms are governed by the laws of Japan." }],
+    },
+  ],
+};
+
+export const terms: Record<Lang, LegalDoc> = { ja, en };
