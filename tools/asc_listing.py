@@ -132,6 +132,8 @@ def main():
         print("version: build already set" if builds else "version: no valid build to attach")
 
     review = LISTING["review"]
+    if len(review["notes"]) > 4000:
+        raise SystemExit(f"review notes: {len(review['notes'])} characters (App Store Connect allows 4000)")
     detail = call("GET", f"/v1/appStoreVersions/{version['id']}/appStoreReviewDetail").get("data")
     if detail:
         patch("appStoreReviewDetails", detail["id"], detail["attributes"], review, "reviewDetail")
