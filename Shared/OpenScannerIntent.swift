@@ -3,10 +3,10 @@ import AppIntents
 /// Opens the app on the scan tab (docs/DESIGN_1.1.md §3, D). Shared by the app and the widget extension:
 /// the control in the extension names this intent, and iOS runs it in the app because it is an OpenIntent.
 struct OpenScannerIntent: OpenIntent {
-    static let title: LocalizedStringResource = "QRをスキャン"
-    static let description = IntentDescription("誠実QRリーダーを開いて、すぐにスキャンを始めます。")
+    static let title: LocalizedStringResource = "intent.scan.title"
+    static let description = IntentDescription("intent.scan.description")
 
-    @Parameter(title: "開く画面")
+    @Parameter(title: "intent.scan.target")
     var target: AppScreen
 
     init() {}
@@ -28,8 +28,8 @@ struct OpenScannerIntent: OpenIntent {
 enum AppScreen: String, AppEnum {
     case scanner
 
-    static let typeDisplayRepresentation: TypeDisplayRepresentation = "画面"
-    static let caseDisplayRepresentations: [AppScreen: DisplayRepresentation] = [.scanner: "スキャン"]
+    static let typeDisplayRepresentation: TypeDisplayRepresentation = "intent.screen.type"
+    static let caseDisplayRepresentations: [AppScreen: DisplayRepresentation] = [.scanner: "intent.screen.scanner"]
 }
 
 #if !WIDGET_EXTENSION

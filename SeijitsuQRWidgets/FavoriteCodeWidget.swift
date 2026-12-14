@@ -12,7 +12,7 @@ struct FavoriteEntity: AppEntity {
     let title: String
     let kindTitle: String
 
-    static let typeDisplayRepresentation: TypeDisplayRepresentation = "お気に入り"
+    static let typeDisplayRepresentation: TypeDisplayRepresentation = "widget.favorite.type"
     static let defaultQuery = FavoriteQuery()
 
     var displayRepresentation: DisplayRepresentation {
@@ -41,10 +41,10 @@ struct FavoriteQuery: EntityQuery {
 }
 
 struct SelectFavoriteIntent: WidgetConfigurationIntent {
-    static let title: LocalizedStringResource = "ウィジェットに表示するQR"
-    static let description = IntentDescription("お気に入りから選びます。選んだコードはホーム画面に表示されます（Wi-Fi のパスワード入りの QR も、そのまま表示されます）。")
+    static let title: LocalizedStringResource = "widget.select.title"
+    static let description = IntentDescription("widget.select.description")
 
-    @Parameter(title: "表示するQR")
+    @Parameter(title: "widget.select.favorite")
     var favorite: FavoriteEntity?
 
     init() {}
@@ -79,7 +79,7 @@ struct FavoriteCodeProvider: AppIntentTimelineProvider {
         return FavoriteCodeEntry(date: .now, isPro: snapshot?.isPro ?? false, favorite: chosen ?? favorites.first, hasFavorites: !favorites.isEmpty)
     }
 
-    static let sample = WidgetSnapshot.Favorite(id: UUID(), title: "お店のWi-Fi", kindTitle: "Wi-Fi", symbologyRaw: "qr", content: "WIFI:T:WPA;S:Sample;P:sample;;")
+    static let sample = WidgetSnapshot.Favorite(id: UUID(), title: String(localized: "widget.sample.title"), kindTitle: "Wi-Fi", symbologyRaw: "qr", content: "WIFI:T:WPA;S:Sample;P:sample;;")
 }
 
 struct FavoriteCodeWidget: Widget {
@@ -90,8 +90,8 @@ struct FavoriteCodeWidget: Widget {
             FavoriteCodeView(entry: entry)
                 .containerBackground(Color.white, for: .widget)
         }
-        .configurationDisplayName("お気に入りのQR")
-        .description("お気に入りの QR コードやバーコードを、ホーム画面にそのまま表示します（Pro）。")
+        .configurationDisplayName("widget.favorite.name")
+        .description("widget.favorite.description")
         .supportedFamilies([.systemSmall, .systemMedium])
     }
 }
@@ -107,14 +107,14 @@ struct FavoriteCodeView: View {
     var body: some View {
         Group {
             if !entry.isPro {
-                message(title: "Pro で使えます", detail: "タップして詳細")
+                message(title: "widget.pro.title", detail: "widget.pro.detail")
                     .widgetURL(URL(string: "seijitsuqr://pro"))
             } else if let favorite = entry.favorite {
                 code(favorite)
                     .widgetURL(URL(string: "seijitsuqr://open"))
             } else {
-                message(title: entry.hasFavorites ? "QR を選んでください" : "お気に入りがありません",
-                        detail: entry.hasFavorites ? "長押しして「ウィジェットを編集」" : "アプリの履歴で ☆ を付けてください")
+                message(title: entry.hasFavorites ? "widget.choose.title" : "widget.none.title",
+                        detail: entry.hasFavorites ? "widget.choose.detail" : "widget.none.detail")
                     .widgetURL(URL(string: "seijitsuqr://open"))
             }
         }
@@ -137,7 +137,7 @@ struct FavoriteCodeView: View {
                         .foregroundStyle(Self.ink)
                         .lineLimit(2)
                     Spacer(minLength: 0)
-                    Text("誠実QRリーダー")
+                    Text("app.name")
                         .font(.caption2.weight(.semibold))
                         .foregroundStyle(Self.accent)
                 }
@@ -161,11 +161,11 @@ struct FavoriteCodeView: View {
                 // On a tinted home screen, keep the code black on white so scanners can still read it.
                 Image(uiImage: image).interpolation(.none).resizable().widgetAccentedRenderingMode(.fullColor)
                     .scaledToFit()
-                    .accessibilityLabel("QRコード")
+                    .accessibilityLabel(Text("widget.code.a11y"))
             } else {
                 Image(uiImage: image).interpolation(.none).resizable()
                     .scaledToFit()
-                    .accessibilityLabel("QRコード")
+                    .accessibilityLabel(Text("widget.code.a11y"))
             }
         } else {
             Image(systemName: "qrcode")
@@ -174,7 +174,7 @@ struct FavoriteCodeView: View {
         }
     }
 
-    private func message(title: String, detail: String) -> some View {
+    private func message(title: LocalizedStringKey, detail: LocalizedStringKey) -> some View {
         VStack(spacing: 8) {
             Image(systemName: "qrcode")
                 .font(.title)

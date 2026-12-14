@@ -36,7 +36,7 @@ final class WatchCodeStore: NSObject, WCSessionDelegate {
     }
 
     private static var samples: [WatchCode] {
-        [("SampleWiFi", "Seijitsu-Guest", "Wi-Fi"), ("SampleCard", "会員証（誠実書店）", "URL")].compactMap { name, title, kind in
+        [("SampleWiFi", "Seijitsu-Guest", "Wi-Fi"), ("SampleCard", String(localized: "watch.sample.card"), "URL")].compactMap { name, title, kind in
             guard let png = UIImage(named: name)?.pngData() else { return nil }
             return WatchCode(id: UUID(), title: title, kindTitle: kind, image: png)
         }
@@ -72,7 +72,7 @@ struct WatchCodeList: View {
                     VStack(spacing: 8) {
                         Image(systemName: "qrcode")
                             .font(.title)
-                        Text("iPhone の誠実QRリーダーの設定で、表示するお気に入りを選んでください。")
+                        Text("watch.empty")
                             .font(.footnote)
                             .multilineTextAlignment(.center)
                             .foregroundStyle(.secondary)
