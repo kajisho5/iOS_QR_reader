@@ -1,7 +1,8 @@
-import type { Block } from "@/content/types";
+import { copy } from "@/content/site";
+import type { Block, Lang } from "@/content/types";
 import { Icon } from "./Icon";
 
-export function Blocks({ blocks, tone = "text" }: { blocks: Block[]; tone?: "text" | "sub" }) {
+export function Blocks({ blocks, lang, tone = "text" }: { blocks: Block[]; lang: Lang; tone?: "text" | "sub" }) {
   const color = tone === "sub" ? "text-sub" : "text-text";
   return (
     <>
@@ -35,7 +36,7 @@ export function Blocks({ blocks, tone = "text" }: { blocks: Block[]; tone?: "tex
                 <a href={block.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-medium text-brand underline underline-offset-4">
                   {block.text}
                   <Icon name="external" size={16} />
-                  <span className="sr-only">（新しいタブで開きます）</span>
+                  <span className="sr-only">{copy[lang].newTab}</span>
                 </a>
               </p>
             );

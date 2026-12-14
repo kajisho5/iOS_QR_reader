@@ -2,6 +2,7 @@
 import Foundation
 
 enum L10n {
+    static var appName: String { String(localized: "app.name") }
     static var codeDisplayBrightness: String { String(localized: "codeDisplay.brightness") }
     static func codeDisplayImage(_ p1: String) -> String {
         String(format: String(localized: "codeDisplay.image"), p1)
@@ -18,6 +19,7 @@ enum L10n {
     static var commonOpenSettings: String { String(localized: "common.openSettings") }
     static var commonShare: String { String(localized: "common.share") }
     static var commonYes: String { String(localized: "common.yes") }
+    static var controlScanTitle: String { String(localized: "control.scan.title") }
     static var createBadgeFree: String { String(localized: "create.badge.free") }
     static var createBadgePro: String { String(localized: "create.badge.pro") }
     static var createColorBackground: String { String(localized: "create.color.background") }
@@ -175,6 +177,22 @@ enum L10n {
     static var historySectionToday: String { String(localized: "history.section.today") }
     static var historySectionYesterday: String { String(localized: "history.section.yesterday") }
     static var historyTitle: String { String(localized: "history.title") }
+    static var intentCreateDescription: String { String(localized: "intent.create.description") }
+    static var intentCreateFilename: String { String(localized: "intent.create.filename") }
+    static var intentCreateText: String { String(localized: "intent.create.text") }
+    static var intentCreateTitle: String { String(localized: "intent.create.title") }
+    static var intentErrorEmptyText: String { String(localized: "intent.error.emptyText") }
+    static var intentErrorNoCode: String { String(localized: "intent.error.noCode") }
+    static var intentErrorTooLong: String { String(localized: "intent.error.tooLong") }
+    static var intentErrorUnreadableImage: String { String(localized: "intent.error.unreadableImage") }
+    static var intentReadDescription: String { String(localized: "intent.read.description") }
+    static var intentReadImage: String { String(localized: "intent.read.image") }
+    static var intentReadTitle: String { String(localized: "intent.read.title") }
+    static var intentScanDescription: String { String(localized: "intent.scan.description") }
+    static var intentScanTarget: String { String(localized: "intent.scan.target") }
+    static var intentScanTitle: String { String(localized: "intent.scan.title") }
+    static var intentScreenScanner: String { String(localized: "intent.screen.scanner") }
+    static var intentScreenType: String { String(localized: "intent.screen.type") }
     static var kindContact: String { String(localized: "kind.contact") }
     static var kindEmail: String { String(localized: "kind.email") }
     static var kindEvent: String { String(localized: "kind.event") }
@@ -485,9 +503,26 @@ enum L10n {
     }
     static var urlRiskShortenerMessage: String { String(localized: "urlRisk.shortener.message") }
     static var urlRiskShortenerTitle: String { String(localized: "urlRisk.shortener.title") }
+    static var watchEmpty: String { String(localized: "watch.empty") }
+    static var watchSampleCard: String { String(localized: "watch.sample.card") }
+    static var widgetChooseDetail: String { String(localized: "widget.choose.detail") }
+    static var widgetChooseTitle: String { String(localized: "widget.choose.title") }
+    static var widgetCodeA11y: String { String(localized: "widget.code.a11y") }
+    static var widgetFavoriteDescription: String { String(localized: "widget.favorite.description") }
+    static var widgetFavoriteName: String { String(localized: "widget.favorite.name") }
+    static var widgetFavoriteType: String { String(localized: "widget.favorite.type") }
+    static var widgetNoneDetail: String { String(localized: "widget.none.detail") }
+    static var widgetNoneTitle: String { String(localized: "widget.none.title") }
+    static var widgetProDetail: String { String(localized: "widget.pro.detail") }
+    static var widgetProTitle: String { String(localized: "widget.pro.title") }
+    static var widgetSampleTitle: String { String(localized: "widget.sample.title") }
+    static var widgetSelectDescription: String { String(localized: "widget.select.description") }
+    static var widgetSelectFavorite: String { String(localized: "widget.select.favorite") }
+    static var widgetSelectTitle: String { String(localized: "widget.select.title") }
 
     /// Every key in the catalog, used by tests to verify each one resolves.
     static let allKeys: [String] = [
+        "app.name",
         "codeDisplay.brightness",
         "codeDisplay.image",
         "codeDisplay.note",
@@ -502,6 +537,7 @@ enum L10n {
         "common.openSettings",
         "common.share",
         "common.yes",
+        "control.scan.title",
         "create.badge.free",
         "create.badge.pro",
         "create.color.background",
@@ -643,6 +679,22 @@ enum L10n {
         "history.section.today",
         "history.section.yesterday",
         "history.title",
+        "intent.create.description",
+        "intent.create.filename",
+        "intent.create.text",
+        "intent.create.title",
+        "intent.error.emptyText",
+        "intent.error.noCode",
+        "intent.error.tooLong",
+        "intent.error.unreadableImage",
+        "intent.read.description",
+        "intent.read.image",
+        "intent.read.title",
+        "intent.scan.description",
+        "intent.scan.target",
+        "intent.scan.title",
+        "intent.screen.scanner",
+        "intent.screen.type",
         "kind.contact",
         "kind.email",
         "kind.event",
@@ -915,5 +967,21 @@ enum L10n {
         "urlRisk.port.title",
         "urlRisk.shortener.message",
         "urlRisk.shortener.title",
+        "watch.empty",
+        "watch.sample.card",
+        "widget.choose.detail",
+        "widget.choose.title",
+        "widget.code.a11y",
+        "widget.favorite.description",
+        "widget.favorite.name",
+        "widget.favorite.type",
+        "widget.none.detail",
+        "widget.none.title",
+        "widget.pro.detail",
+        "widget.pro.title",
+        "widget.sample.title",
+        "widget.select.description",
+        "widget.select.favorite",
+        "widget.select.title",
     ]
 }

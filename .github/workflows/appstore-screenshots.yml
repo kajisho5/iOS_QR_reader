@@ -1,5 +1,6 @@
 # Captures the App Store screenshots on the 6.9" iPhone and 13" iPad simulators (ScreenSnapshotTests,
-# SNAPSHOT_PROFILE=appstore) and uploads them as an artifact. They are sent to App Store Connect only when the
+# SNAPSHOT_PROFILE=appstore) in Japanese (appstore-screenshots/ja) and English (appstore-screenshots/en), and
+# uploads them as an artifact. The English purchase screen shows the US price read from App Store Connect. They are sent to App Store Connect only when the
 # commit message contains [asc-upload] (or on a manual run), after the images have been checked.
 name: appstore-screenshots
 
@@ -7,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/new-session-6aeoeq]
-    paths: [SeijitsuQR/**, SeijitsuQRWatch/**, SeijitsuQRTests/ScreenSnapshotTests.swift, SeijitsuQRTests/StoreFrame.swift, StoreKit/**, project.yml, tools/asc_screenshots.py, .github/workflows/appstore-screenshots.yml]
+    paths: [SeijitsuQR/**, SeijitsuQRWatch/**, SeijitsuQRTests/ScreenSnapshotTests.swift, SeijitsuQRTests/StoreFrame.swift, StoreKit/**, project.yml, tools/asc_screenshots.py, tools/asc_price.py, .github/workflows/appstore-screenshots.yml]
 
 permissions:
   contents: read
@@ -17,8 +18,12 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 45
     env:
-      TEST_RUNNER_SNAPSHOT_DIR: ${{ github.workspace }}/appstore-screenshots
       TEST_RUNNER_SNAPSHOT_PROFILE: appstore
+      BUNDLE_ID: com.seventhwell.seijitsuqr
+      IAP_PRODUCT_ID: com.seventhwell.seijitsuqr.pro
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
     steps:
       - uses: actions/checkout@v6
 
@@ -48,25 +53,40 @@ jobs:
       - name: Generate Xcode project
         run: xcodegen generate
 
-      - name: Capture on iPhone
+      - name: Read the US price of Pro
+        working-directory: tools
+        run: |
+          pip3 install --quiet --break-system-packages pyjwt cryptography || pip3 install --quiet pyjwt cryptography
+          price=$(python3 asc_price.py USA)
+          echo "US price: $price"
+          echo "TEST_RUNNER_SNAPSHOT_PRICE=$price" >> "$GITHUB_ENV"
+
+      - name: Build for testing
         run: |
           set +e
-          xcodebuild test -project SeijitsuQR.xcodeproj -scheme SeijitsuQR -destination "id=$IPHONE_UDID" \
-            -derivedDataPath build/DerivedData -only-testing:SeijitsuQRTests/ScreenSnapshotTests -testLanguage ja -testRegion JP \
-            CODE_SIGNING_ALLOWED=NO > xcodebuild-appstore-iphone.log 2>&1
+          xcodebuild build-for-testing -project SeijitsuQR.xcodeproj -scheme SeijitsuQR -destination "id=$IPHONE_UDID" \
+            -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO > xcodebuild-appstore-build.log 2>&1
           status=$?
-          grep -E "error:|✔|✘|\*\* " xcodebuild-appstore-iphone.log | tail -40
+          grep -E "error:|\*\* " xcodebuild-appstore-build.log | tail -40
           exit $status
 
-      - name: Capture on iPad
+      - name: Capture on iPhone and iPad
         run: |
           set +e
-          xcodebuild test-without-building -project SeijitsuQR.xcodeproj -scheme SeijitsuQR -destination "id=$IPAD_UDID" \
-            -derivedDataPath build/DerivedData -only-testing:SeijitsuQRTests/ScreenSnapshotTests -testLanguage ja -testRegion JP \
-            CODE_SIGNING_ALLOWED=NO > xcodebuild-appstore-ipad.log 2>&1
-          status=$?
-          grep -E "error:|✔|✘|\*\* " xcodebuild-appstore-ipad.log | tail -40
-          exit $status
+          failed=0
+          for lang in ja en; do
+            region=JP; [ "$lang" = en ] && region=US
+            for device in IPHONE IPAD; do
+              udid_var=${device}_UDID
+              log=xcodebuild-appstore-$lang-$device.log
+              TEST_RUNNER_SNAPSHOT_DIR="$PWD/appstore-screenshots/$lang" xcodebuild test-without-building \
+                -project SeijitsuQR.xcodeproj -scheme SeijitsuQR -destination "id=${!udid_var}" -derivedDataPath build/DerivedData \
+                -only-testing:SeijitsuQRTests/ScreenSnapshotTests -testLanguage "$lang" -testRegion "$region" \
+                CODE_SIGNING_ALLOWED=NO > "$log" 2>&1 || failed=1
+              echo "== $lang $device"; grep -E "error:|✔|✘|\*\* " "$log" | tail -20
+            done
+          done
+          exit $failed
 
       - name: Capture on Apple Watch
         run: |
@@ -86,18 +106,21 @@ jobs:
             CODE_SIGNING_ALLOWED=NO SYMROOT="$PWD/build/watch" > xcodebuild-appstore-watch.log 2>&1 || { tail -40 xcodebuild-appstore-watch.log; exit 1; }
           xcrun simctl install "$udid" build/watch/Debug-watchsimulator/SeijitsuQRWatch.app
           xcrun simctl status_bar "$udid" override --time 9:41 || true
-          for shot in "01-list:-StoreScreenshots" "02-code:-StoreScreenshots -StoreScreenshotCode"; do
-            name=${shot%%:*}; args=${shot#*:}
-            xcrun simctl terminate "$udid" com.seventhwell.seijitsuqr.watchkitapp || true
-            xcrun simctl launch "$udid" com.seventhwell.seijitsuqr.watchkitapp $args
-            sleep 8
-            xcrun simctl io "$udid" screenshot "appstore-screenshots/appstore-watch-$name.png"
+          for lang in ja en; do
+            locale=ja_JP; [ "$lang" = en ] && locale=en_US
+            for shot in "01-list:-StoreScreenshots" "02-code:-StoreScreenshots -StoreScreenshotCode"; do
+              name=${shot%%:*}; args=${shot#*:}
+              xcrun simctl terminate "$udid" com.seventhwell.seijitsuqr.watchkitapp || true
+              xcrun simctl launch "$udid" com.seventhwell.seijitsuqr.watchkitapp $args -AppleLanguages "($lang)" -AppleLocale "$locale"
+              sleep 8
+              xcrun simctl io "$udid" screenshot "appstore-screenshots/$lang/appstore-watch-$name.png"
+            done
           done
 
       - name: Show what was captured
         run: |
-          cat appstore-screenshots/diagnostics-appstore-*.txt
-          for f in appstore-screenshots/*.png; do echo "$f $(sips -g pixelWidth -g pixelHeight "$f" | awk '/pixel/{printf "%s ", $2}')"; done
+          cat appstore-screenshots/*/diagnostics-appstore-*.txt
+          for f in appstore-screenshots/*/*.png; do echo "$f $(sips -g pixelWidth -g pixelHeight "$f" | awk '/pixel/{printf "%s ", $2}')"; done
 
       - name: Upload artifact
         if: always()
@@ -113,11 +136,6 @@ jobs:
         if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[asc-upload]')
         working-directory: tools
         run: |
-          pip3 install --quiet --break-system-packages pyjwt cryptography || pip3 install --quiet pyjwt cryptography
-          python3 asc_screenshots.py ../appstore-screenshots
-        env:
-          BUNDLE_ID: com.seventhwell.seijitsuqr
-          IAP_PRODUCT_ID: com.seventhwell.seijitsuqr.pro
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          LOCALE=ja python3 asc_screenshots.py ../appstore-screenshots/ja
+          # The In-App Purchase review screenshot is sent once, from the Japanese set.
+          LOCALE=en-US IAP_PRODUCT_ID= python3 asc_screenshots.py ../appstore-screenshots/en

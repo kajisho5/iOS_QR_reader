@@ -1,7 +1,7 @@
 import { externalLinks } from "./site";
-import type { FaqItem } from "./types";
+import type { FaqItem, Lang } from "./types";
 
-export const faq: FaqItem[] = [
+const ja: FaqItem[] = [
   {
     id: "restore",
     question: "購入した Pro が反映されない",
@@ -36,3 +36,41 @@ export const faq: FaqItem[] = [
     answer: [{ kind: "p", text: "iOS 17 / iPadOS 17 以降の iPhone と iPad です。" }],
   },
 ];
+
+const en: FaqItem[] = [
+  {
+    id: "restore",
+    question: "Pro doesn't show up after I bought it",
+    answer: [{ kind: "p", text: "Tap Restore Purchase in Settings. You need to be signed in with the same Apple Account you used to buy it." }],
+  },
+  {
+    id: "refund",
+    question: "I'd like a refund",
+    answer: [
+      { kind: "p", text: "Apple handles refunds for App Store purchases. Request one from Report a Problem." },
+      { kind: "link", text: "Report a Problem (Apple)", href: externalLinks.reportProblem },
+    ],
+  },
+  {
+    id: "camera",
+    question: "The camera view is black",
+    answer: [{ kind: "p", text: "Turn on Camera in iPhone Settings > Honest QR. Scanning from photos works even without camera access." }],
+  },
+  {
+    id: "wifi",
+    question: "I can't join the Wi-Fi network",
+    answer: [{ kind: "p", text: "The security type or password in the code may not match the network's real settings. You can also tap Copy Password on the result screen and join manually." }],
+  },
+  {
+    id: "history",
+    question: "History stops at 30 items",
+    answer: [{ kind: "p", text: "The free version keeps the latest 30. With Pro there is no limit." }],
+  },
+  {
+    id: "devices",
+    question: "Which devices are supported?",
+    answer: [{ kind: "p", text: "iPhone and iPad with iOS 17 / iPadOS 17 or later. Apple Watch with watchOS 10 or later (Pro)." }],
+  },
+];
+
+export const faq: Record<Lang, FaqItem[]> = { ja, en };

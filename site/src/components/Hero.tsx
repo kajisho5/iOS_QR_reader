@@ -1,6 +1,8 @@
-import { site } from "@/content/site";
+import { copy, site } from "@/content/site";
+import type { Lang } from "@/content/types";
 
-export function Hero() {
+export function Hero({ lang }: { lang: Lang }) {
+  const c = copy[lang];
   const badge = "rounded-xl border border-white/50 bg-white/15 px-6 py-3 text-[15px] font-bold text-white md:text-base";
   return (
     <section className="hero text-white">
@@ -8,21 +10,19 @@ export function Hero() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/app-icon.png" alt="" width={260} height={260} className="size-[104px] md:order-2 md:size-[260px]" />
         <div className="mt-5 md:mt-0">
-          <h1 className="text-[28px] font-extrabold leading-tight md:text-5xl">{site.appName}</h1>
+          <h1 className="text-[28px] font-extrabold leading-tight md:text-5xl">{c.appName}</h1>
           <p className="mt-4 text-base font-semibold leading-[1.75] md:mt-6 md:text-[22px] md:leading-[1.65]">
-            広告なし。サブスクなし。
+            {c.tagline[0]}
             <br />
-            読み取った内容は端末の外に出ません。
+            {c.tagline[1]}
           </p>
-          <p className="mt-3 hidden text-white/85 md:block">iPhone と iPad の QR コード・バーコードリーダー（{site.minimumOS}）</p>
+          <p className="mt-3 hidden text-white/85 md:block">
+            {lang === "ja" ? `${c.heroNote}（${c.minimumOS}）` : `${c.heroNote} (${c.minimumOS})`}
+          </p>
           <div className="mt-8">
-            {site.appStoreURL ? (
-              <a href={site.appStoreURL} className={`inline-block ${badge} hover:bg-white/25`}>
-                App Store でダウンロード
-              </a>
-            ) : (
-              <p className={`inline-block ${badge}`}>App Store で近日公開</p>
-            )}
+            <a href={site.appStoreURL} className={`inline-block ${badge} hover:bg-white/25`}>
+              {c.download}
+            </a>
           </div>
         </div>
       </div>

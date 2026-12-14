@@ -1,3 +1,5 @@
+export type Lang = "ja" | "en";
+
 export type Block =
   | { kind: "p"; text: string }
   | { kind: "list"; items: string[] }

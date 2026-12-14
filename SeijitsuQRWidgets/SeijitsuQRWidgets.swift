@@ -23,10 +23,10 @@ struct ScanControl: ControlWidget {
     var body: some ControlWidgetConfiguration {
         StaticControlConfiguration(kind: Self.kind) {
             ControlWidgetButton(action: OpenScannerIntent(target: .scanner)) {
-                Label("QRスキャン", systemImage: "qrcode.viewfinder")
+                Label("control.scan.title", systemImage: "qrcode.viewfinder")
             }
         }
-        .displayName("QRスキャン")
-        .description("誠実QRリーダーを開いて、すぐにスキャンを始めます。")
+        .displayName("control.scan.title")
+        .description("intent.scan.description")
     }
 }

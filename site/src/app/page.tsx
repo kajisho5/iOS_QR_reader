@@ -1,14 +1,7 @@
-import { FeaturesAndPrice } from "@/components/FeaturesAndPrice";
-import { Hero } from "@/components/Hero";
-import { PageShell } from "@/components/PageShell";
-import { PromiseCards } from "@/components/PromiseCards";
+import { Page, pageMetadata } from "@/components/Pages";
+
+export const metadata = pageMetadata("ja", "top");
 
 export default function HomePage() {
-  return (
-    <PageShell active="top">
-      <Hero />
-      <PromiseCards />
-      <FeaturesAndPrice />
-    </PageShell>
-  );
+  return <Page lang="ja" page="top" />;
 }

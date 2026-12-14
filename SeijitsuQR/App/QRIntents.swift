@@ -7,10 +7,10 @@ import UniformTypeIdentifiers
 
 /// "QRコードを作成": text in, a PNG of the QR code out.
 struct CreateQRCodeIntent: AppIntent {
-    static let title: LocalizedStringResource = "QRコードを作成"
-    static let description = IntentDescription("テキストや URL から QR コードの画像（PNG）を作ります。作ったものは履歴に保存しません。")
+    static let title: LocalizedStringResource = "intent.create.title"
+    static let description = IntentDescription("intent.create.description")
 
-    @Parameter(title: "テキスト", inputOptions: String.IntentInputOptions(multiline: true))
+    @Parameter(title: "intent.create.text", inputOptions: String.IntentInputOptions(multiline: true))
     var text: String
 
     init() {}
@@ -25,7 +25,7 @@ struct CreateQRCodeIntent: AppIntent {
 
     @MainActor
     func perform() async throws -> some IntentResult & ReturnsValue<IntentFile> {
-        .result(value: IntentFile(data: try Self.png(for: text), filename: "QRコード.png", type: .png))
+        .result(value: IntentFile(data: try Self.png(for: text), filename: L10n.intentCreateFilename + ".png", type: .png))
     }
 
     @MainActor
@@ -38,10 +38,10 @@ struct CreateQRCodeIntent: AppIntent {
 
 /// "画像のQRコードを読む": an image in, the content of every code in it out.
 struct ReadCodesInImageIntent: AppIntent {
-    static let title: LocalizedStringResource = "画像のQRコードを読む"
-    static let description = IntentDescription("画像に写った QR コードやバーコードの中身を取り出します。複数あれば全部を返します。読み取りはこの端末の中だけで行い、履歴には保存しません。")
+    static let title: LocalizedStringResource = "intent.read.title"
+    static let description = IntentDescription("intent.read.description")
 
-    @Parameter(title: "画像")
+    @Parameter(title: "intent.read.image")
     var image: IntentFile
 
     init() {}
@@ -66,10 +66,10 @@ enum QRIntentError: Error, CustomLocalizedStringResourceConvertible {
 
     var localizedStringResource: LocalizedStringResource {
         switch self {
-        case .emptyText: "QR コードにするテキストが空です。"
-        case .tooLong: "テキストが長すぎて、QR コードにできません。"
-        case .unreadableImage: "画像を読み込めませんでした。"
-        case .noCode: "画像からコードが見つかりませんでした。"
+        case .emptyText: "intent.error.emptyText"
+        case .tooLong: "intent.error.tooLong"
+        case .unreadableImage: "intent.error.unreadableImage"
+        case .noCode: "intent.error.noCode"
         }
     }
 }

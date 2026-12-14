@@ -1,9 +1,66 @@
 {
   "sourceLanguage": "ja",
   "strings": {
+    "${image} のコードを読む": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read codes in ${image}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${image} のコードを読む"
+          }
+        }
+      }
+    },
+    "${text} から QR コードを作成": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create QR code from ${text}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${text} から QR コードを作成"
+          }
+        }
+      }
+    },
+    "app.name": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Honest QR"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誠実QRリーダー"
+          }
+        }
+      }
+    },
     "codeDisplay.brightness": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen brightness is at maximum while this is shown"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -15,6 +72,12 @@
     "codeDisplay.image": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image of the code for %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -26,6 +89,12 @@
     "codeDisplay.note": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code was rebuilt from what was scanned. The pattern may look different from the original, but it reads the same."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -37,6 +106,12 @@
     "codeDisplay.shareImage": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Image"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -48,6 +123,12 @@
     "common.cancel": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -59,6 +140,12 @@
     "common.close": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -70,6 +157,12 @@
     "common.copied": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -81,6 +174,12 @@
     "common.copy": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -92,6 +191,12 @@
     "common.no": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -103,6 +208,12 @@
     "common.off": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -114,6 +225,12 @@
     "common.on": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -125,6 +242,12 @@
     "common.openSettings": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -136,6 +259,12 @@
     "common.share": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -147,6 +276,12 @@
     "common.yes": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -155,9 +290,32 @@
         }
       }
     },
+    "control.scan.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR Scan"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QRスキャン"
+          }
+        }
+      }
+    },
     "create.badge.free": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -169,6 +327,12 @@
     "create.badge.pro": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -180,6 +344,12 @@
     "create.color.background": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Background"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +361,12 @@
     "create.color.foreground": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pattern"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -202,6 +378,12 @@
     "create.color.lockedMessage": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change the pattern and background colors with Pro. Hard-to-read combinations can't be chosen."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -213,6 +395,12 @@
     "create.color.refused": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This combination is hard to scan, so it can't be chosen. Keep the pattern darker than the background, with strong contrast."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -224,6 +412,12 @@
     "create.color.reset": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Black and White"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -235,6 +429,12 @@
     "create.color.seePro": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Pro"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -246,6 +446,12 @@
     "create.color.swatch": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color %lld"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -257,6 +463,12 @@
     "create.color.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -268,6 +480,12 @@
     "create.field.address": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Address"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -279,6 +497,12 @@
     "create.field.allDay": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All-day"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -290,6 +514,12 @@
     "create.field.body": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -301,6 +531,12 @@
     "create.field.email": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -312,6 +548,12 @@
     "create.field.end": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ends"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -323,6 +565,12 @@
     "create.field.eventTitle": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -334,6 +582,12 @@
     "create.field.familyName": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last Name"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -345,6 +599,12 @@
     "create.field.givenName": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First Name"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -356,6 +616,12 @@
     "create.field.hidden": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hidden Network"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -367,6 +633,12 @@
     "create.field.jobTitle": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Job Title"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -378,6 +650,12 @@
     "create.field.latitude": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latitude (-90 to 90)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -389,6 +667,12 @@
     "create.field.location": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -400,6 +684,12 @@
     "create.field.longitude": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longitude (-180 to 180)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -411,6 +701,12 @@
     "create.field.mailTo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -422,6 +718,12 @@
     "create.field.mailTo.prompt": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. info@example.com"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -433,6 +735,12 @@
     "create.field.note": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -444,6 +752,12 @@
     "create.field.notes": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -455,6 +769,12 @@
     "create.field.organization": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Company"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -466,6 +786,12 @@
     "create.field.password": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -477,6 +803,12 @@
     "create.field.phone": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -488,6 +820,12 @@
     "create.field.phoneNumber": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone Number"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -499,6 +837,12 @@
     "create.field.phoneNumber.prompt": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. +1 555-123-4567"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -510,6 +854,12 @@
     "create.field.placeName": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name (optional)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -521,6 +871,12 @@
     "create.field.security": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Security"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -532,6 +888,12 @@
     "create.field.smsBody": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message (optional)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -543,6 +905,12 @@
     "create.field.smsTo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone Number to Text"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -554,6 +922,12 @@
     "create.field.ssid": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network Name (SSID)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -565,6 +939,12 @@
     "create.field.ssid.prompt": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. MyHome-WiFi"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -576,6 +956,12 @@
     "create.field.start": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starts"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -587,6 +973,12 @@
     "create.field.subject": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subject"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -598,6 +990,12 @@
     "create.field.text": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -609,6 +1007,12 @@
     "create.field.text.prompt": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text to put in the QR code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -620,6 +1024,12 @@
     "create.field.url": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -631,6 +1041,12 @@
     "create.field.url.contact": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -642,6 +1058,12 @@
     "create.field.url.prompt": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -653,6 +1075,12 @@
     "create.generate": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create QR Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -664,6 +1092,12 @@
     "create.geo.denied.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To use this, set this app's location access to \"While Using the App\" in Settings. You can also type the latitude and longitude."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -675,6 +1109,12 @@
     "create.geo.denied.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location Access Is Off"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -686,6 +1126,12 @@
     "create.geo.failed": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't get your current location. Try again, or type the latitude and longitude."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -697,6 +1143,12 @@
     "create.geo.locating": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finding your current location…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -708,6 +1160,12 @@
     "create.geo.note": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No map is shown, because loading map images would need the internet. Your location is used only when you tap the button, and is never sent anywhere."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -719,6 +1177,12 @@
     "create.geo.useCurrent": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Current Location"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -730,6 +1194,12 @@
     "create.image.a11y": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR code image"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -741,6 +1211,12 @@
     "create.invalid.contact": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a name, company, phone number or email."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -752,6 +1228,12 @@
     "create.invalid.email": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the email address to send to."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -763,6 +1245,12 @@
     "create.invalid.event": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a title, and make the end time no earlier than the start."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -774,6 +1262,12 @@
     "create.invalid.geo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a latitude from -90 to 90 and a longitude from -180 to 180."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -785,6 +1279,12 @@
     "create.invalid.phone": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a phone number."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -796,6 +1296,12 @@
     "create.invalid.sms": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the phone number to text."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -807,6 +1313,12 @@
     "create.invalid.text": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter some text."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -818,6 +1330,12 @@
     "create.invalid.url": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a valid URL (e.g. example.com)."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -829,6 +1347,12 @@
     "create.invalid.wifi": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the network name. A password is also needed for secured networks."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -840,6 +1364,12 @@
     "create.kind.contact": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -851,6 +1381,12 @@
     "create.kind.contact.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name, phone, email"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -862,6 +1398,12 @@
     "create.kind.email": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -873,6 +1415,12 @@
     "create.kind.email.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To, subject, message"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -884,6 +1432,12 @@
     "create.kind.event": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Event"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -895,6 +1449,12 @@
     "create.kind.event.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date, time and place"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -906,6 +1466,12 @@
     "create.kind.geo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -917,6 +1483,12 @@
     "create.kind.geo.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latitude and longitude"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -928,6 +1500,12 @@
     "create.kind.phone": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -939,6 +1517,12 @@
     "create.kind.phone.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone number"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -950,6 +1534,12 @@
     "create.kind.sms": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SMS"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -961,6 +1551,12 @@
     "create.kind.sms.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number and message"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -972,6 +1568,12 @@
     "create.kind.text": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -983,6 +1585,12 @@
     "create.kind.text.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any text"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -994,6 +1602,12 @@
     "create.kind.url": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1005,6 +1619,12 @@
     "create.kind.url.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A link to a web page"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1016,6 +1636,12 @@
     "create.kind.wifi": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1027,6 +1653,12 @@
     "create.kind.wifi.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network and password"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1038,6 +1670,12 @@
     "create.locked.a11y": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, available with Pro"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1049,6 +1687,12 @@
     "create.locked.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase. No monthly or weekly payments"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1060,6 +1704,12 @@
     "create.locked.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create Wi-Fi, contact, event, email and more with Pro"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1071,6 +1721,12 @@
     "create.paste.a11y": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste copied text into the field"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1082,6 +1738,12 @@
     "create.photoDenied.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To save QR codes you create, allow this app to add photos in the Settings app."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1093,6 +1755,12 @@
     "create.photoDenied.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving to Photos Isn't Allowed"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1104,6 +1772,12 @@
     "create.photoFailed.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1115,6 +1789,12 @@
     "create.photoFailed.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Save"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1126,6 +1806,12 @@
     "create.preview.empty": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fill in the fields and tap Create QR Code to see it here."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1137,6 +1823,12 @@
     "create.saveToPhotos": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save to Photos"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1148,6 +1840,12 @@
     "create.savedToPhotos": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved to Photos"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1159,6 +1857,12 @@
     "create.section.input": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1170,6 +1874,12 @@
     "create.section.preview": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your QR Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1181,6 +1891,12 @@
     "create.subtitle": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codes you create are saved to History too"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1192,6 +1908,12 @@
     "create.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1203,6 +1925,12 @@
     "create.tooLong": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is too long to fit in a QR code. Please shorten it."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1214,6 +1942,12 @@
     "csv.header.content": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Content"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1225,6 +1959,12 @@
     "csv.header.date": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1236,6 +1976,12 @@
     "csv.header.favorite": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorite"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1247,6 +1993,12 @@
     "csv.header.kind": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1258,6 +2010,12 @@
     "csv.header.note": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1269,6 +2027,12 @@
     "csv.header.source": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1280,6 +2044,12 @@
     "csv.header.symbology": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code Format"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1291,6 +2061,12 @@
     "history.autosaveOff.action": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1302,6 +2078,12 @@
     "history.autosaveOff.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn it on to save what you scan and create on this device."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1313,6 +2095,12 @@
     "history.autosaveOff.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History Autosave Is Off"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1324,6 +2112,12 @@
     "history.delete": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1335,6 +2129,12 @@
     "history.deleteAll": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete All"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1346,6 +2146,12 @@
     "history.deleteAll.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All items, including favorites, will be deleted (%lld). This can't be undone."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1357,6 +2163,12 @@
     "history.deleteAll.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete All History?"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1368,6 +2180,12 @@
     "history.detail.empty.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an item from the list to see its details here."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1379,6 +2197,12 @@
     "history.detail.empty.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an Item"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1390,6 +2214,12 @@
     "history.empty.action": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start Scanning"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1401,6 +2231,12 @@
     "history.empty.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR codes and barcodes you scan are saved here automatically. They're kept only on this device."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1412,6 +2248,12 @@
     "history.empty.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No History Yet"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1423,6 +2265,12 @@
     "history.export.csv": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export as CSV"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1434,6 +2282,12 @@
     "history.filter.all": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1445,6 +2299,12 @@
     "history.filter.favorites": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1456,6 +2316,12 @@
     "history.filter.label": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1467,6 +2333,12 @@
     "history.free.count": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld of %2$lld · Unlimited with Pro (one-time)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1478,6 +2350,12 @@
     "history.free.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The free version keeps the latest 30"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1489,6 +2367,12 @@
     "history.lock.method.faceId": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face ID"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1500,6 +2384,12 @@
     "history.lock.method.opticId": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optic ID"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1511,6 +2401,12 @@
     "history.lock.method.passcode": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passcode"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1522,6 +2418,12 @@
     "history.lock.method.touchId": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touch ID"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1533,6 +2435,12 @@
     "history.lock.reason": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm it's you to see your history"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1544,6 +2452,12 @@
     "history.lock.unavailable.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History lock needs a passcode on this device. Set one in the iPhone Settings app."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1555,6 +2469,12 @@
     "history.lock.unavailable.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock Isn't Available"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1566,6 +2486,12 @@
     "history.locked.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use %@ to see it."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1577,6 +2503,12 @@
     "history.locked.note": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanning and creating still work while it's locked."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1588,6 +2520,12 @@
     "history.locked.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History Is Locked"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1599,6 +2537,12 @@
     "history.locked.unlock": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock with %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1610,6 +2554,12 @@
     "history.noResults.action": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Filter"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1621,6 +2571,12 @@
     "history.noResults.filterTitle": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Matching History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1632,6 +2588,12 @@
     "history.noResults.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try a different search or filter."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1643,6 +2605,12 @@
     "history.noResults.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No History Matches “%@”"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1654,6 +2622,12 @@
     "history.note.line": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note: %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1665,6 +2639,12 @@
     "history.search.prompt": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search by date, type or content"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1676,6 +2656,12 @@
     "history.section.today": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1687,6 +2673,12 @@
     "history.section.yesterday": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yesterday"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1698,6 +2690,12 @@
     "history.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1706,9 +2704,287 @@
         }
       }
     },
+    "intent.create.description": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Makes a QR code image (PNG) from text or a URL. It isn't saved to History."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テキストや URL から QR コードの画像（PNG）を作ります。作ったものは履歴に保存しません。"
+          }
+        }
+      }
+    },
+    "intent.create.filename": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR Code"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QRコード"
+          }
+        }
+      }
+    },
+    "intent.create.text": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テキスト"
+          }
+        }
+      }
+    },
+    "intent.create.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create QR Code"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QRコードを作成"
+          }
+        }
+      }
+    },
+    "intent.error.emptyText": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is no text to turn into a QR code."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR コードにするテキストが空です。"
+          }
+        }
+      }
+    },
+    "intent.error.noCode": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No code was found in the image."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像からコードが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "intent.error.tooLong": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The text is too long to fit in a QR code."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テキストが長すぎて、QR コードにできません。"
+          }
+        }
+      }
+    },
+    "intent.error.unreadableImage": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't load the image."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像を読み込めませんでした。"
+          }
+        }
+      }
+    },
+    "intent.read.description": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gets the content of the QR codes and barcodes in an image, all of them if there are several. Reading happens only on this device and nothing is saved to History."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像に写った QR コードやバーコードの中身を取り出します。複数あれば全部を返します。読み取りはこの端末の中だけで行い、履歴には保存しません。"
+          }
+        }
+      }
+    },
+    "intent.read.image": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像"
+          }
+        }
+      }
+    },
+    "intent.read.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read QR Codes in Image"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像のQRコードを読む"
+          }
+        }
+      }
+    },
+    "intent.scan.description": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens Honest QR and starts scanning right away."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誠実QRリーダーを開いて、すぐにスキャンを始めます。"
+          }
+        }
+      }
+    },
+    "intent.scan.target": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen to Open"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く画面"
+          }
+        }
+      }
+    },
+    "intent.scan.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan QR Code"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QRをスキャン"
+          }
+        }
+      }
+    },
+    "intent.screen.scanner": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキャン"
+          }
+        }
+      }
+    },
+    "intent.screen.type": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面"
+          }
+        }
+      }
+    },
     "kind.contact": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1720,6 +2996,12 @@
     "kind.email": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1731,6 +3013,12 @@
     "kind.event": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calendar Event"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1742,6 +3030,12 @@
     "kind.geo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1753,6 +3047,12 @@
     "kind.phone": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1764,6 +3064,12 @@
     "kind.sms": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SMS"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1775,6 +3081,12 @@
     "kind.text": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1786,6 +3098,12 @@
     "kind.url": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1797,6 +3115,12 @@
     "kind.wifi": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1808,6 +3132,12 @@
     "menu.go": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1819,6 +3149,12 @@
     "menu.searchHistory": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1830,6 +3166,12 @@
     "meta.separator": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " ·"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1841,6 +3183,12 @@
     "paywall.buy": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy for %@ (one-time)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1852,6 +3200,12 @@
     "paywall.failed.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1863,6 +3217,12 @@
     "paywall.failed.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase Didn't Go Through"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1874,6 +3234,12 @@
     "paywall.feature.color.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose from easy-to-scan combinations"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1885,6 +3251,12 @@
     "paywall.feature.color.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR code colors"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1896,6 +3268,12 @@
     "paywall.feature.count.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Counts each time a code is scanned. Export as CSV"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1907,6 +3285,12 @@
     "paywall.feature.count.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Count while scanning (stocktaking)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1918,6 +3302,12 @@
     "paywall.feature.create.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi, contacts, events, email, phone, SMS and locations"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1929,6 +3319,12 @@
     "paywall.feature.create.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create every kind of QR code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1940,6 +3336,12 @@
     "paywall.feature.csv.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens in any spreadsheet app"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1951,6 +3353,12 @@
     "paywall.feature.csv.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export history as CSV"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1962,6 +3370,12 @@
     "paywall.feature.history.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The free version keeps the latest 30"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1973,6 +3387,12 @@
     "paywall.feature.history.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlimited history"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1984,6 +3404,12 @@
     "paywall.feature.watch.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show your favorite QR codes on your Watch"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1995,6 +3421,12 @@
     "paywall.feature.watch.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show on Apple Watch"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2006,6 +3438,12 @@
     "paywall.feature.widget.detail": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Put a favorite QR code on your Home Screen"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2017,6 +3455,12 @@
     "paywall.feature.widget.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home Screen widget"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2028,6 +3472,12 @@
     "paywall.features.header": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Pro adds"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2039,6 +3489,12 @@
     "paywall.footer.charge": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Apple Account is charged once."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2050,6 +3506,12 @@
     "paywall.footer.restore": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore it on any iPhone or iPad with the same Apple Account."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2061,6 +3523,12 @@
     "paywall.honest.noAds": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No ads, now or ever"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2072,6 +3540,12 @@
     "paywall.honest.oneTime": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is a one-time purchase. No monthly or weekly payments"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2083,6 +3557,12 @@
     "paywall.loadFailed": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't load the product. Check your connection and try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2094,6 +3574,12 @@
     "paywall.nothingToRestore.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases were found for this Apple Account."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2105,6 +3591,12 @@
     "paywall.nothingToRestore.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to Restore"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2116,6 +3608,12 @@
     "paywall.pending.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro will turn on automatically once the purchase is approved."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2127,6 +3625,12 @@
     "paywall.pending.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for Approval"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2138,6 +3642,12 @@
     "paywall.privacy": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy Policy"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2149,6 +3659,12 @@
     "paywall.purchased": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchased"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2160,6 +3676,12 @@
     "paywall.restore": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Purchase"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2171,6 +3693,12 @@
     "paywall.restoreFailed.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check your connection and try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2182,6 +3710,12 @@
     "paywall.restoreFailed.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Restore"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2193,6 +3727,12 @@
     "paywall.restored.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro is now available."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2204,6 +3744,12 @@
     "paywall.restored.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase Restored"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2215,6 +3761,12 @@
     "paywall.retry": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2226,6 +3778,12 @@
     "paywall.scanFree": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanning is free and unlimited."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2237,6 +3795,12 @@
     "paywall.subtitle": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pay once. Keep it forever."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2248,6 +3812,12 @@
     "paywall.terms": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terms of Use"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2259,6 +3829,12 @@
     "paywall.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Honest QR Pro"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2270,6 +3846,12 @@
     "print.button": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Print"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2281,6 +3863,12 @@
     "print.caption": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Text Below"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2292,6 +3880,12 @@
     "print.caption.note": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text: %@. Passwords are never printed as text (they're inside the QR code)."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2303,6 +3897,12 @@
     "print.choosePrinter": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Printer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2314,6 +3914,12 @@
     "print.failed": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't print. Check your printer and try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2325,6 +3931,12 @@
     "print.labels.summary": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 columns × 6 rows on A4 (18 labels) of the same code."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2336,6 +3948,12 @@
     "print.layout": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layout"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2347,6 +3965,12 @@
     "print.layout.labels": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Labels"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2358,6 +3982,12 @@
     "print.layout.single": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One Large Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2369,6 +3999,12 @@
     "print.paperNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sizes are for A4 paper printed at 100% (no scaling)."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2380,6 +4016,12 @@
     "print.size": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size of Each Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2391,6 +4033,12 @@
     "print.size.value": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cm"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2402,6 +4050,12 @@
     "print.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Print"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2413,6 +4067,12 @@
     "result.book.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Book (ISBN)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2424,6 +4084,12 @@
     "result.bookSearch": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search as a Book"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2435,6 +4101,12 @@
     "result.codePreviewHint": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to enlarge"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2446,6 +4118,12 @@
     "result.contact.add": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to Contacts"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2457,6 +4135,12 @@
     "result.contact.address": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Address"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2468,6 +4152,12 @@
     "result.contact.email": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2479,6 +4169,12 @@
     "result.contact.name": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2490,6 +4186,12 @@
     "result.contact.organization": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Company"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2501,6 +4203,12 @@
     "result.contact.phone": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2512,6 +4220,12 @@
     "result.contact.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Job Title"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2523,6 +4237,12 @@
     "result.contact.url": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2534,6 +4254,12 @@
     "result.content": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Content"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2545,6 +4271,12 @@
     "result.domain": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domain"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2556,6 +4288,12 @@
     "result.email.body": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2567,6 +4305,12 @@
     "result.email.compose": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write Email"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2578,6 +4322,12 @@
     "result.email.subject": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subject"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2589,6 +4339,12 @@
     "result.email.to": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2600,6 +4356,12 @@
     "result.favorite": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorite"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2611,6 +4373,12 @@
     "result.favorite.add": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to Favorites"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2622,6 +4390,12 @@
     "result.favorite.remove": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from Favorites"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2633,6 +4407,12 @@
     "result.geo.label": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Place"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2644,6 +4424,12 @@
     "result.geo.latitude": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latitude"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2655,6 +4441,12 @@
     "result.geo.longitude": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longitude"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2666,6 +4458,12 @@
     "result.geo.openMaps": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Maps"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2677,6 +4475,12 @@
     "result.linkFull": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link (full address, nothing cut off)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2688,6 +4492,12 @@
     "result.notSaved": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History autosave is off"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2699,6 +4509,12 @@
     "result.note.count": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2710,6 +4526,12 @@
     "result.note.footer": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes are saved only in this device's history."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2721,6 +4543,12 @@
     "result.note.prompt": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. Guest Wi-Fi, 3rd floor meeting room"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2732,6 +4560,12 @@
     "result.note.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2743,6 +4577,12 @@
     "result.openFailed.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No app on this device can open this link."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2754,6 +4594,12 @@
     "result.openFailed.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Open"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2765,6 +4611,12 @@
     "result.openInBrowser": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Browser"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2776,6 +4628,12 @@
     "result.openNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing is sent until you tap Open in Browser."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2787,6 +4645,12 @@
     "result.phone.call": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2798,6 +4662,12 @@
     "result.phone.number": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone Number"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2809,6 +4679,12 @@
     "result.product.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Product Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2820,6 +4696,12 @@
     "result.saved": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved to History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2831,6 +4713,12 @@
     "result.scheme": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2842,6 +4730,12 @@
     "result.scheme.http": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "http (not encrypted)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2853,6 +4747,12 @@
     "result.scheme.https": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https (encrypted)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2864,6 +4764,12 @@
     "result.showBarcode": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2875,6 +4781,12 @@
     "result.showCode": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show QR"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2886,6 +4798,12 @@
     "result.showCodeUnavailable": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't Show"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2897,6 +4815,12 @@
     "result.showCodeUnavailableNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This kind of code (Data Matrix), or a code whose content doesn't follow its standard, can't be shown as an image."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2908,6 +4832,12 @@
     "result.sms.body": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2919,6 +4849,12 @@
     "result.sms.compose": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write SMS"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2930,6 +4866,12 @@
     "result.sms.number": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2941,6 +4883,12 @@
     "result.webSearch": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search Web"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2952,6 +4900,12 @@
     "result.webSearchNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search Web sends this number to the search site (%@) and opens the results in Safari. Nothing is sent until you tap."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2963,6 +4917,12 @@
     "result.wifi.connect": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Join This Wi-Fi"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2974,6 +4934,12 @@
     "result.wifi.connectNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS asks you to confirm before joining."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2985,6 +4951,12 @@
     "result.wifi.connected": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2996,6 +4968,12 @@
     "result.wifi.copyPassword": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Password"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3007,6 +4985,12 @@
     "result.wifi.failed.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the network name and password, and try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3018,6 +5002,12 @@
     "result.wifi.failed.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Connect"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3029,6 +5019,12 @@
     "result.wifi.hidden": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hidden Network"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3040,6 +5036,12 @@
     "result.wifi.password": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3051,6 +5053,12 @@
     "result.wifi.password.hide": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide Password"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3062,6 +5070,12 @@
     "result.wifi.password.none": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3073,6 +5087,12 @@
     "result.wifi.password.show": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Password"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3084,6 +5104,12 @@
     "result.wifi.security": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Security"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3095,6 +5121,12 @@
     "result.wifi.security.open": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None (not encrypted)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3106,6 +5138,12 @@
     "result.wifi.security.wep": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEP"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3117,6 +5155,12 @@
     "result.wifi.security.wpa": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WPA/WPA2/WPA3"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3128,6 +5172,12 @@
     "result.wifi.ssid": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3139,6 +5189,12 @@
     "scan.continuous": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuous"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3150,6 +5206,12 @@
     "scan.continuous.on": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuous On"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3161,6 +5223,12 @@
     "scan.control.continuousOn": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuous On"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3172,6 +5240,12 @@
     "scan.control.countingOn": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Counting On"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3183,6 +5257,12 @@
     "scan.control.paste": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3194,6 +5274,12 @@
     "scan.control.photo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3205,6 +5291,12 @@
     "scan.count.csv": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export as CSV"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3216,6 +5308,12 @@
     "scan.count.csvCode": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3227,6 +5325,12 @@
     "scan.count.csvCount": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Count"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3238,6 +5342,12 @@
     "scan.count.csvLast": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last Scanned"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3249,6 +5359,12 @@
     "scan.count.csvTitle": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Count Results (CSV)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3260,6 +5376,12 @@
     "scan.count.done": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3271,6 +5393,12 @@
     "scan.count.empty": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Put a code in the frame to count it."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3282,6 +5410,12 @@
     "scan.count.footer": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The CSV has the code, type, format, count and last scanned time. History gets one item per code. Finishing clears the counts."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3293,6 +5427,12 @@
     "scan.count.hint": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holding a code in view doesn't count it again. Move away for 1 second to count the next one."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3304,6 +5444,12 @@
     "scan.count.minus": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove one %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3315,6 +5461,12 @@
     "scan.count.pieces": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "× %lld"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3326,6 +5478,12 @@
     "scan.count.plus": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add one %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3337,6 +5495,12 @@
     "scan.count.resultTitle": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Count Results"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3348,6 +5512,12 @@
     "scan.count.save": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save to History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3359,6 +5529,12 @@
     "scan.count.saved": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved to History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3370,6 +5546,12 @@
     "scan.count.summary": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinds: %lld · Total: %lld"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3381,6 +5563,12 @@
     "scan.count.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Counts"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3392,6 +5580,12 @@
     "scan.count.toast": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+1  %@ (now %lld)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3403,6 +5597,12 @@
     "scan.denied.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To scan QR codes and barcodes, allow camera access in Settings."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3414,6 +5614,12 @@
     "scan.denied.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera Access Is Off"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3425,6 +5631,12 @@
     "scan.detected.announcement": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanned. Type: %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3436,6 +5648,12 @@
     "scan.detected.toast": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanned (duplicates aren't recorded)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3447,6 +5665,12 @@
     "scan.hint": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fit the code inside the frame"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3458,6 +5682,12 @@
     "scan.imageLoadFailed.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose another image and try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3469,6 +5699,12 @@
     "scan.imageLoadFailed.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Load the Image"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3480,6 +5716,12 @@
     "scan.mode.continuous": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Scanning (each code once)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3491,6 +5733,12 @@
     "scan.mode.counting": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Count While Scanning (stocktaking, Pro)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3502,6 +5750,12 @@
     "scan.mode.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose How to Scan"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3513,6 +5767,12 @@
     "scan.multipleCodes.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the code to show."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3524,6 +5784,12 @@
     "scan.multipleCodes.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More Than One Code Found"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3535,6 +5801,12 @@
     "scan.multitasking.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanning resumes when the app is full screen again. You can still scan from images."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3546,6 +5818,12 @@
     "scan.multitasking.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Camera Isn't Available While Sharing the Screen with Another App"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3557,6 +5835,12 @@
     "scan.noCode.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose another image, or one where the code is large and sharp."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3568,6 +5852,12 @@
     "scan.noCode.retry": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Another Image"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3579,6 +5869,12 @@
     "scan.noCode.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Code Found"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3590,6 +5886,12 @@
     "scan.pane.empty.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fit a code inside the frame and the result appears here."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3601,6 +5903,12 @@
     "scan.pane.empty.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing Scanned Yet"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3612,6 +5920,12 @@
     "scan.pane.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Result"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3623,6 +5937,12 @@
     "scan.paste": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan copied images or text"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3634,6 +5954,12 @@
     "scan.paste.noCode.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No code was found in the copied image. Copy an image where the code is large and sharp, and try again."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3645,6 +5971,12 @@
     "scan.photo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan from Photos"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3656,6 +5988,12 @@
     "scan.preview": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera preview"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3667,6 +6005,12 @@
     "scan.preview.hint": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinch to zoom, tap to focus. Double-tap to go back to 1×."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3678,6 +6022,12 @@
     "scan.privacyFootnote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you scan is never sent anywhere."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3689,6 +6039,12 @@
     "scan.privacyNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is processed on this device"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3700,6 +6056,12 @@
     "scan.restricted.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The camera is restricted on this device, for example by Screen Time. You can still scan from images."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3711,6 +6073,12 @@
     "scan.restricted.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera Use Is Restricted"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3722,6 +6090,12 @@
     "scan.supported": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR codes and 11 kinds of barcodes"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3733,6 +6107,12 @@
     "scan.torch": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3744,6 +6124,12 @@
     "scan.tray.end": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3755,6 +6141,12 @@
     "scan.tray.new": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3766,6 +6158,12 @@
     "scan.tray.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This Session"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3777,6 +6175,12 @@
     "scan.unavailable.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The camera isn't available on this device. You can still scan from images."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3788,6 +6192,12 @@
     "scan.unavailable.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera Unavailable"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3799,6 +6209,12 @@
     "scan.zoom.reset": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to 1×"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3810,6 +6226,12 @@
     "scan.zoom.value": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@×"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3821,6 +6243,12 @@
     "searchEngine.bing": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bing"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3832,6 +6260,12 @@
     "searchEngine.duckDuckGo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DuckDuckGo"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3843,6 +6277,12 @@
     "searchEngine.google": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3854,6 +6294,12 @@
     "searchEngine.yahooJapan": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yahoo! JAPAN"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3865,6 +6311,12 @@
     "settings.about.header": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3876,6 +6328,12 @@
     "settings.about.privacy": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy Policy"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3887,6 +6345,12 @@
     "settings.about.promise": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No ads · No subscription · No data sent"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3898,6 +6362,12 @@
     "settings.about.terms": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terms of Use"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3909,6 +6379,12 @@
     "settings.about.version": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3920,6 +6396,12 @@
     "settings.history.autosave": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save History Automatically"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3931,6 +6413,12 @@
     "settings.history.footer": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When off, nothing you scan or create is saved. History stays on this device and is included in iCloud Backup. Deleting the app deletes the history."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3942,6 +6430,12 @@
     "settings.history.header": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3953,6 +6447,12 @@
     "settings.history.lock": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock History with %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3964,6 +6464,12 @@
     "settings.history.lockFooter": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When on, you confirm it's you each time you open History. It locks again when you leave the app. Your face or fingerprint data never reaches the app; it's checked on your iPhone."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3975,6 +6481,12 @@
     "settings.pro.buy": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3986,6 +6498,12 @@
     "settings.pro.footer": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not a subscription. No monthly or weekly payments. No ads."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3997,6 +6515,12 @@
     "settings.pro.header": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro (One-Time Purchase)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4008,6 +6532,12 @@
     "settings.pro.name": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Honest QR Pro"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4019,6 +6549,12 @@
     "settings.pro.restore": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Purchase"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4030,6 +6566,12 @@
     "settings.pro.status.free": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not purchased · One-time"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4041,6 +6583,12 @@
     "settings.pro.status.freeWithPrice": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not purchased · One-time %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4052,6 +6600,12 @@
     "settings.pro.status.purchased": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchased · Thank you"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4063,6 +6617,12 @@
     "settings.scan.haptics": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibrate on Scan"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4074,6 +6634,12 @@
     "settings.scan.header": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4085,6 +6651,12 @@
     "settings.scan.searchEngine": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search Site"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4096,6 +6668,12 @@
     "settings.scan.sound": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound on Scan"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4107,6 +6685,12 @@
     "settings.searchEngine.footer": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The site you choose gets the number only when you tap a search button. This app itself never goes online."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4118,6 +6702,12 @@
     "settings.searchEngine.header": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Site for looking up product codes and ISBNs"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4129,6 +6719,12 @@
     "settings.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4140,6 +6736,12 @@
     "settings.watch.codes": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites to Show"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4151,6 +6753,12 @@
     "settings.watch.count": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld selected"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4162,6 +6770,12 @@
     "settings.watch.footer": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sends QR codes you choose from your favorites to your paired Apple Watch. They go directly between iPhone and Watch, never to an internet server."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4173,6 +6787,12 @@
     "settings.watch.header": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Watch"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4184,6 +6804,12 @@
     "settings.watch.noFavorites": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No favorites yet. Tap ☆ on an item in History."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4195,6 +6821,12 @@
     "settings.watch.pickerFooter": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose up to %lld."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4206,6 +6838,12 @@
     "settings.watch.show": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show on Apple Watch (Pro)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4217,6 +6855,12 @@
     "share.copied": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4228,6 +6872,12 @@
     "share.domain": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domain"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4239,6 +6889,12 @@
     "share.historyNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's added to History the next time you open Honest QR (when History autosave is on)."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4250,6 +6906,12 @@
     "share.noCode.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No code was found in the image. Try an image where the code is large and sharp."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4261,6 +6923,12 @@
     "share.openNote": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A browser can't be opened from here (iOS doesn't let screens opened from Share open other apps). To open it, Copy and paste it into Safari, or open it from History in Honest QR."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4272,6 +6940,12 @@
     "share.privacy": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The image is read only on this iPhone and is never sent anywhere."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4283,6 +6957,12 @@
     "share.reading": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4294,6 +6974,12 @@
     "share.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4305,6 +6991,12 @@
     "source.camera": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4316,6 +7008,12 @@
     "source.created": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4327,6 +7025,12 @@
     "source.paste": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4338,6 +7042,12 @@
     "source.photo": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4349,6 +7059,12 @@
     "source.share": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4360,6 +7076,12 @@
     "symbology.aztec": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aztec"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4371,6 +7093,12 @@
     "symbology.code128": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code 128"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4382,6 +7110,12 @@
     "symbology.code39": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code 39"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4393,6 +7127,12 @@
     "symbology.code93": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code 93"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4404,6 +7144,12 @@
     "symbology.dataMatrix": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data Matrix"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4415,6 +7161,12 @@
     "symbology.ean13": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EAN-13"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4426,6 +7178,12 @@
     "symbology.ean8": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EAN-8"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4437,6 +7195,12 @@
     "symbology.itf14": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ITF-14"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4448,6 +7212,12 @@
     "symbology.pdf417": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF417"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4459,6 +7229,12 @@
     "symbology.qr": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR Code"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4470,6 +7246,12 @@
     "symbology.upce": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UPC-E"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4481,6 +7263,12 @@
     "tab.create": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4492,6 +7280,12 @@
     "tab.history": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4503,6 +7297,12 @@
     "tab.scan": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4514,6 +7314,12 @@
     "tab.settings": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4525,6 +7331,12 @@
     "urlRisk.actualDomain": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actual domain: %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4536,6 +7348,12 @@
     "urlRisk.confirm.cancel": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't Open"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4547,6 +7365,12 @@
     "urlRisk.confirm.open": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Anyway"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4558,6 +7382,12 @@
     "urlRisk.confirm.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This URL Has a Warning"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4569,6 +7399,12 @@
     "urlRisk.disguised.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” is only a user name, not where the link goes."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4580,6 +7416,12 @@
     "urlRisk.disguised.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Part Before “@” Isn't the Destination"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4591,6 +7433,12 @@
     "urlRisk.insecure.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you type could be seen along the way. Don't enter passwords or card numbers."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4602,6 +7450,12 @@
     "urlRisk.insecure.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unencrypted Connection (http)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4613,6 +7467,12 @@
     "urlRisk.ip.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Official sites of shops and companies usually use a domain name. It's fine if this is the settings page of a device at home or in a shop."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4624,6 +7484,12 @@
     "urlRisk.ip.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An IP Address, Not a Domain Name"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4635,6 +7501,12 @@
     "urlRisk.lookalike.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This may be a different site made to look like a real one. Even if it looks familiar, check the domain carefully."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4646,6 +7518,12 @@
     "urlRisk.lookalike.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Domain Contains Non-Latin Characters"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4657,6 +7535,12 @@
     "urlRisk.port.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Real sites sometimes use this too, but check where it goes to be safe."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4668,6 +7552,12 @@
     "urlRisk.port.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An Unusual Port (%@)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4679,6 +7569,12 @@
     "urlRisk.shortener.message": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where it really goes isn't known until it opens. This app never goes online, so it can't check. Don't open it unless you know what it is."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4690,10 +7586,288 @@
     "urlRisk.shortener.title": {
       "extractionState": "manual",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Shortened URL"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "短縮URLです"
+          }
+        }
+      }
+    },
+    "watch.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose favorites to show in Honest QR Settings on your iPhone."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone の誠実QRリーダーの設定で、表示するお気に入りを選んでください。"
+          }
+        }
+      }
+    },
+    "watch.sample.card": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Member Card (Honest Books)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会員証（誠実書店）"
+          }
+        }
+      }
+    },
+    "widget.choose.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touch and hold, then Edit Widget"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "長押しして「ウィジェットを編集」"
+          }
+        }
+      }
+    },
+    "widget.choose.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a QR Code"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR を選んでください"
+          }
+        }
+      }
+    },
+    "widget.code.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR code"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QRコード"
+          }
+        }
+      }
+    },
+    "widget.favorite.description": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows a favorite QR code or barcode on your Home Screen, ready to scan (Pro)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りの QR コードやバーコードを、ホーム画面にそのまま表示します（Pro）。"
+          }
+        }
+      }
+    },
+    "widget.favorite.name": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorite QR"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りのQR"
+          }
+        }
+      }
+    },
+    "widget.favorite.type": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorite"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入り"
+          }
+        }
+      }
+    },
+    "widget.none.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap ☆ on an item in History"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリの履歴で ☆ を付けてください"
+          }
+        }
+      }
+    },
+    "widget.none.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Favorites"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りがありません"
+          }
+        }
+      }
+    },
+    "widget.pro.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap for details"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タップして詳細"
+          }
+        }
+      }
+    },
+    "widget.pro.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Available with Pro"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro で使えます"
+          }
+        }
+      }
+    },
+    "widget.sample.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shop Wi-Fi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お店のWi-Fi"
+          }
+        }
+      }
+    },
+    "widget.select.description": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose from your favorites. The code appears on your Home Screen as is (a Wi-Fi QR code shows with its password inside)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りから選びます。選んだコードはホーム画面に表示されます（Wi-Fi のパスワード入りの QR も、そのまま表示されます）。"
+          }
+        }
+      }
+    },
+    "widget.select.favorite": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR Code to Show"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示するQR"
+          }
+        }
+      }
+    },
+    "widget.select.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR Code for the Widget"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウィジェットに表示するQR"
           }
         }
       }

@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "SeijitsuQR/Resources/Localizable.xcstrings"
 OUTPUT = ROOT / "SeijitsuQR/Core/Localization/L10n.swift"
 SPEC = re.compile(r"%(?:\d+\$)?(lld|ld|d|@)")
+# Every catalog must have all of these (docs/DESIGN_1.4.md §3.1).
+LANGUAGES = ("ja", "en")
 
 
 def member_name(key: str) -> str:
@@ -35,7 +37,8 @@ def render(catalog: dict) -> str:
         "",
         "enum L10n {",
     ]
-    keys = sorted(catalog["strings"])
+    # Keys with "${...}" are App Intents parameter summaries, looked up by App Intents itself.
+    keys = sorted(k for k in catalog["strings"] if "${" not in k)
     for key in keys:
         value = catalog["strings"][key]["localizations"][source]["stringUnit"]["value"]
         specs = SPEC.findall(value)
@@ -61,7 +64,28 @@ def render(catalog: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def untranslated(path: Path) -> list[str]:
+    """Keys that lack one of the app's languages (or whose specifiers differ from the source)."""
+    catalog = json.loads(path.read_text(encoding="utf-8"))
+    source = catalog["sourceLanguage"]
+    problems = []
+    for key, entry in sorted(catalog["strings"].items()):
+        locs = entry.get("localizations", {})
+        for lang in LANGUAGES:
+            value = locs.get(lang, {}).get("stringUnit", {}).get("value")
+            if not value:
+                problems.append(f"{path.relative_to(ROOT)}: {key}: no {lang}")
+            elif sorted(SPEC.findall(value)) != sorted(SPEC.findall(locs[source]["stringUnit"]["value"])):
+                problems.append(f"{path.relative_to(ROOT)}: {key}: {lang} placeholders differ from {source}")
+    return problems
+
+
 def main() -> int:
+    problems = [p for path in sorted(ROOT.glob("*/**/*.xcstrings")) if "DerivedData" not in path.parts
+                for p in untranslated(path)]
+    if problems:
+        print("Missing or mismatched translations:\n" + "\n".join(problems), file=sys.stderr)
+        return 1
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     generated = render(catalog)
     if "--check" in sys.argv:

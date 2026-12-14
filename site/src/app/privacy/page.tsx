@@ -1,14 +1,7 @@
-import type { Metadata } from "next";
-import { LegalDocument } from "@/components/LegalDocument";
-import { PageShell } from "@/components/PageShell";
-import { privacy } from "@/content/privacy";
+import { Page, pageMetadata } from "@/components/Pages";
 
-export const metadata: Metadata = { title: privacy.title, description: privacy.description, alternates: { canonical: "/privacy/" } };
+export const metadata = pageMetadata("ja", "privacy");
 
-export default function Page() {
-  return (
-    <PageShell active="privacy">
-      <LegalDocument doc={privacy} />
-    </PageShell>
-  );
+export default function PrivacyPage() {
+  return <Page lang="ja" page="privacy" />;
 }
