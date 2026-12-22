@@ -44,9 +44,21 @@ def main():
     app_id = app["id"]
     patch("apps", app_id, app["attributes"], {"contentRightsDeclaration": LISTING["contentRightsDeclaration"]}, "app")
 
-    # A new version number in listing.json starts the next update: create that version once.
-    if not call("GET", f"/v1/apps/{app_id}/appStoreVersions", **{"filter[platform]": "IOS",
-                                                                 "filter[versionString]": LISTING["versionString"]})["data"]:
+    # A new version number in listing.json starts the next update: create that version once. Only one unsubmitted
+    # version can exist, so "renameDraft" names an existing draft to renumber instead.
+    def find_version(number):
+        return call("GET", f"/v1/apps/{app_id}/appStoreVersions", **{"filter[platform]": "IOS",
+                                                                     "filter[versionString]": number})["data"]
+
+    draft = LISTING.get("renameDraft")
+    if draft and not find_version(LISTING["versionString"]):
+        for version in find_version(draft):
+            state = version["attributes"].get("appVersionState")
+            if state != "PREPARE_FOR_SUBMISSION":
+                raise SystemExit(f"version {draft} is {state}, not a draft")
+            patch("appStoreVersions", version["id"], version["attributes"],
+                  {"versionString": LISTING["versionString"]}, f"version {draft}")
+    if not find_version(LISTING["versionString"]):
         call("POST", "/v1/appStoreVersions", {"data": {"type": "appStoreVersions",
              "attributes": {"platform": "IOS", "versionString": LISTING["versionString"]},
              "relationships": {"app": {"data": {"type": "apps", "id": app_id}}}}})
