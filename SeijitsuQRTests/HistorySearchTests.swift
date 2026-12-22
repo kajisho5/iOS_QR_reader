@@ -69,9 +69,9 @@ struct CSVExporterTests {
     @Test func rowUsesLocalTimeAndLabels() {
         let entry = HistoryEntry(content: "4901234567894", kind: .text, symbology: .ean13, source: .camera, createdAt: Date(timeIntervalSince1970: 0), isFavorite: true)
         let lines = exporter.makeCSV([entry]).split(separator: "\r\n")
-        #expect(lines[1] == "1970-01-01 09:00:00,text,4901234567894,ean13,camera,はい,")
+        #expect(lines[1] == "1970-01-01 09:00:00,text,4901234567894,ean13,camera,はい,,")
         let noted = HistoryEntry(content: "x", kind: .text, symbology: nil, source: .paste, createdAt: Date(timeIntervalSince1970: 0), isFavorite: false, note: "倉庫B, 棚3")
-        #expect(exporter.makeCSV([noted]).split(separator: "\r\n")[1] == "1970-01-01 09:00:00,text,x,,paste,いいえ,\"倉庫B, 棚3\"")
+        #expect(exporter.makeCSV([noted]).split(separator: "\r\n")[1] == "1970-01-01 09:00:00,text,x,,paste,いいえ,\"倉庫B, 棚3\",")
     }
 
     @Test func quotesCommasQuotesAndNewlines() {

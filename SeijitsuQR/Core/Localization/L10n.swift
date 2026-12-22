@@ -13,6 +13,7 @@ enum L10n {
     static var commonClose: String { String(localized: "common.close") }
     static var commonCopied: String { String(localized: "common.copied") }
     static var commonCopy: String { String(localized: "common.copy") }
+    static var commonDone: String { String(localized: "common.done") }
     static var commonNo: String { String(localized: "common.no") }
     static var commonOff: String { String(localized: "common.off") }
     static var commonOn: String { String(localized: "common.on") }
@@ -127,6 +128,7 @@ enum L10n {
     static var csvHeaderNote: String { String(localized: "csv.header.note") }
     static var csvHeaderSource: String { String(localized: "csv.header.source") }
     static var csvHeaderSymbology: String { String(localized: "csv.header.symbology") }
+    static var csvHeaderTags: String { String(localized: "csv.header.tags") }
     static var historyAutosaveOffAction: String { String(localized: "history.autosaveOff.action") }
     static var historyAutosaveOffMessage: String { String(localized: "history.autosaveOff.message") }
     static var historyAutosaveOffTitle: String { String(localized: "history.autosaveOff.title") }
@@ -481,6 +483,37 @@ enum L10n {
     static var tabHistory: String { String(localized: "tab.history") }
     static var tabScan: String { String(localized: "tab.scan") }
     static var tabSettings: String { String(localized: "tab.settings") }
+    static func tagsA11y(_ p1: String) -> String {
+        String(format: String(localized: "tags.a11y"), p1)
+    }
+    static func tagsCount(_ p1: Int) -> String {
+        String(format: String(localized: "tags.count"), p1)
+    }
+    static var tagsDeleteMessage: String { String(localized: "tags.delete.message") }
+    static func tagsDeleteTitle(_ p1: String) -> String {
+        String(format: String(localized: "tags.delete.title"), p1)
+    }
+    static var tagsEditTitle: String { String(localized: "tags.edit.title") }
+    static var tagsErrorDuplicate: String { String(localized: "tags.error.duplicate") }
+    static func tagsErrorTooLong(_ p1: Int) -> String {
+        String(format: String(localized: "tags.error.tooLong"), p1)
+    }
+    static func tagsErrorTooMany(_ p1: Int) -> String {
+        String(format: String(localized: "tags.error.tooMany"), p1)
+    }
+    static var tagsFilterLabel: String { String(localized: "tags.filter.label") }
+    static var tagsNameLabel: String { String(localized: "tags.name.label") }
+    static var tagsNewAdd: String { String(localized: "tags.new.add") }
+    static func tagsNewFooter(_ p1: Int, _ p2: Int) -> String {
+        String(format: String(localized: "tags.new.footer"), p1, p2)
+    }
+    static var tagsNewPrompt: String { String(localized: "tags.new.prompt") }
+    static var tagsNewTitle: String { String(localized: "tags.new.title") }
+    static var tagsPickTitle: String { String(localized: "tags.pick.title") }
+    static func tagsRenameA11y(_ p1: String) -> String {
+        String(format: String(localized: "tags.rename.a11y"), p1)
+    }
+    static var tagsTitle: String { String(localized: "tags.title") }
     static func urlRiskActualDomain(_ p1: String) -> String {
         String(format: String(localized: "urlRisk.actualDomain"), p1)
     }
@@ -531,6 +564,7 @@ enum L10n {
         "common.close",
         "common.copied",
         "common.copy",
+        "common.done",
         "common.no",
         "common.off",
         "common.on",
@@ -641,6 +675,7 @@ enum L10n {
         "csv.header.note",
         "csv.header.source",
         "csv.header.symbology",
+        "csv.header.tags",
         "history.autosaveOff.action",
         "history.autosaveOff.message",
         "history.autosaveOff.title",
@@ -951,6 +986,23 @@ enum L10n {
         "tab.history",
         "tab.scan",
         "tab.settings",
+        "tags.a11y",
+        "tags.count",
+        "tags.delete.message",
+        "tags.delete.title",
+        "tags.edit.title",
+        "tags.error.duplicate",
+        "tags.error.tooLong",
+        "tags.error.tooMany",
+        "tags.filter.label",
+        "tags.name.label",
+        "tags.new.add",
+        "tags.new.footer",
+        "tags.new.prompt",
+        "tags.new.title",
+        "tags.pick.title",
+        "tags.rename.a11y",
+        "tags.title",
         "urlRisk.actualDomain",
         "urlRisk.confirm.cancel",
         "urlRisk.confirm.open",

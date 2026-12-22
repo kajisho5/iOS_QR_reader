@@ -40,8 +40,8 @@ struct HistoryStoreTests {
         #expect(records.first?.isFavorite == true)
     }
 
-    /// A store written by 1.0–1.1 (schema V1) opens in 1.2 (V2) with every record kept and no note.
-    @Test func version1StoreMigratesToVersion2() throws {
+    /// A store written by 1.0–1.1 (schema V1) opens in the current version with every record kept, no note and no tags.
+    @Test func version1StoreMigrates() throws {
         let directory = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         defer { try? FileManager.default.removeItem(at: directory) }
@@ -69,11 +69,53 @@ struct HistoryStoreTests {
             #expect(record.isFavorite)
             #expect(record.createdAt == Date(timeIntervalSince1970: 1_793_000_000))
             #expect(record.note == nil)
+            #expect(record.sortedTags.isEmpty)
             record.note = "倉庫Bの棚3"
             try migrated.mainContext.save()
         }
 
         let reopened = try HistoryContainer.make(at: url)
         #expect(try reopened.mainContext.fetch(FetchDescriptor<ScanRecord>()).first?.note == "倉庫Bの棚3")
+    }
+
+    /// A store written by 1.2–1.4 (schema V2) opens in 1.5 (V3) with every record and note kept, and takes tags.
+    @Test func version2StoreMigratesToVersion3() throws {
+        let directory = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let url = directory.appending(path: "History.store")
+        let id = UUID()
+
+        do {
+            let schema = Schema(versionedSchema: HistorySchemaV2.self)
+            let container = try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, url: url, cloudKitDatabase: .none)])
+            container.mainContext.insert(HistorySchemaV2.ScanRecord(
+                id: id, createdAt: Date(timeIntervalSince1970: 1_793_000_000), content: "WIFI:S:Guest;;",
+                kind: .wifi, symbology: .qr, source: .photo, isFavorite: true, note: "3階"
+            ))
+            container.mainContext.insert(HistorySchemaV2.ScanRecord(
+                createdAt: Date(timeIntervalSince1970: 1_793_000_100), content: "x", kind: .text, symbology: nil, source: .created
+            ))
+            try container.mainContext.save()
+        }
+
+        do {
+            let migrated = try HistoryContainer.make(at: url)
+            let records = try migrated.mainContext.fetch(FetchDescriptor<ScanRecord>(sortBy: [SortDescriptor(\.createdAt)]))
+            #expect(records.map(\.content) == ["WIFI:S:Guest;;", "x"])
+            let record = try #require(records.first)
+            #expect(record.id == id)
+            #expect(record.kind == .wifi)
+            #expect(record.source == .photo)
+            #expect(record.isFavorite)
+            #expect(record.note == "3階")
+            #expect(record.sortedTags.isEmpty)
+            let store = TagStore(context: migrated.mainContext)
+            try store.toggle(try store.add("店"), on: record)
+        }
+
+        let reopened = try HistoryContainer.make(at: url)
+        let records = try reopened.mainContext.fetch(FetchDescriptor<ScanRecord>(sortBy: [SortDescriptor(\.createdAt)]))
+        #expect(records.map { $0.sortedTags.map(\.name) } == [["店"], []])
     }
 }

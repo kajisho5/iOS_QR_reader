@@ -17,6 +17,8 @@ struct ResultView: View {
     var addContact: ((ContactCard) -> Void)?
     /// Shows the note field (history detail only; docs/DESIGN_1.2.md §3, H).
     var showsNote = false
+    /// The history record whose tags are shown and edited (history detail only; docs/DESIGN_1.5.md §3.2, R).
+    var taggedRecord: ScanRecord?
 
     @Environment(\.modelContext) private var modelContext
     @Environment(AppSettings.self) private var settings
@@ -43,6 +45,9 @@ struct ResultView: View {
                 }
                 header
                 details
+                if let taggedRecord {
+                    RecordTagsSection(record: taggedRecord)
+                }
                 if showsNote, result.recordID != nil {
                     noteEditor
                 }

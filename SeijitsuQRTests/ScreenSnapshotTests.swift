@@ -137,13 +137,20 @@ import UIKit
         let defaults = try #require(UserDefaults(suiteName: "snapshots-\(UUID().uuidString)"))
         let settings = AppSettings(defaults: defaults)
 
-        for tab in AppTab.allCases {
-            let view = RootView(initialTab: tab)
+        let wifi = try #require(try container.mainContext.fetch(FetchDescriptor<ScanRecord>()).first(where: { $0.kind == .wifi }))
+        var views = AppTab.allCases.map { ($0.snapshotName, AnyView(RootView(initialTab: $0))) }
+        views += [
+            ("tags-detail", AnyView(HistoryView(initialSelection: wifi.persistentModelID).environment(ProStore()))),
+            ("tags-pick", AnyView(TagPickerView(record: wifi))),
+            ("tags-edit", AnyView(TagEditorView())),
+        ]
+        for (name, content) in views {
+            let view = content
                 .environment(settings)
                 .modelContainer(container)
             let image = try await render(view, size: bounds, scale: scene.screen.scale, in: scene)
             let data = try #require(image.pngData())
-            try data.write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-duo-\(display)-\(tab.snapshotName).png"))
+            try data.write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-duo-\(display)-\(name).png"))
         }
     }
 
@@ -212,8 +219,12 @@ private enum SampleHistory {
             RecordDraft(content: "https://example.org/menu/lunch", kind: .url, symbology: .qr, source: .photo, createdAt: now.addingTimeInterval(-180_000)),
             RecordDraft(content: "9784000000000", kind: .text, symbology: .ean13, source: .camera, createdAt: now.addingTimeInterval(-260_000)),
         ]
-        for draft in drafts {
-            try recorder.record(draft, isPro: true)
+        let store = TagStore(context: container.mainContext)
+        let tags = try (english ? ["Shops", "Work", "Home"] : ["店", "仕事", "家"]).map { try store.add($0) }
+        let tagsByIndex: [Int: [HistoryTag]] = [0: [tags[0]], 1: [tags[0], tags[1]], 3: [tags[1]], 5: [tags[0]]]
+        for (index, draft) in drafts.enumerated() {
+            let record = try recorder.record(draft, isPro: true)
+            for tag in tagsByIndex[index] ?? [] { try store.toggle(tag, on: record) }
         }
         return container
     }
