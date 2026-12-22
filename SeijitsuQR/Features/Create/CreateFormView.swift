@@ -68,7 +68,7 @@ struct CreateFormView: View {
                 inputForm
             }
         }
-        // Reaches under the status bar and home indicator, which the side-by-side layout otherwise leaves white.
+        // Fills the area behind the navigation bar, which the side-by-side layout does not scroll under.
         .background { Color(.systemGroupedBackground).ignoresSafeArea() }
         .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
         .navigationTitle(kind.title)

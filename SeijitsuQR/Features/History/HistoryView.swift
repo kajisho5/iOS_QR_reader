@@ -92,10 +92,12 @@ struct HistoryView: View {
                     HistoryFilterBar(query: $query)
                         .listRowInsets(EdgeInsets(top: 4, leading: 0, bottom: 4, trailing: 0))
                         .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
                     if !tags.isEmpty {
                         TagFilterBar(tags: tags, query: $query) { isEditingTags = true }
                             .listRowInsets(EdgeInsets(top: 0, leading: 0, bottom: 0, trailing: 0))
                             .listRowBackground(Color.clear)
+                            .listRowSeparator(.hidden)
                     }
                     if !isPro {
                         Button { requestPro(.unlimitedHistory) } label: {
@@ -106,6 +108,7 @@ struct HistoryView: View {
                         .hoverEffect(.highlight)
                         .listRowInsets(EdgeInsets(top: 4, leading: 0, bottom: 4, trailing: 0))
                         .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
                     }
                 }
                 ForEach(sections) { section in

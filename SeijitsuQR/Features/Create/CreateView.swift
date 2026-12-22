@@ -67,6 +67,8 @@ struct CreateView: View {
                 }
             }
             .navigationSplitViewStyle(.balanced)
+            // On iPad the split view leaves the status bar strip above the tab bar to the white window background.
+            .background { Color(.systemGroupedBackground).ignoresSafeArea() }
         } else {
             NavigationStack(path: $path) {
                 ScrollView {
