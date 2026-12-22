@@ -11,7 +11,7 @@ import UIKit
 /// real size, scale and traits with no size class overrides, and names the files after that display:
 /// `screen-duo-<outer|inner>-<tab>.png`. With SNAPSHOT_PROFILE=appstore it captures the App Store screenshots
 /// at the simulator's native resolution, each screen framed with its headline (StoreFrame):
-/// `appstore-<iphone|ipad>-<NN>-<name>.png`, plus `iap-review.png` (the purchase screen without a frame) on iPhone.
+/// `appstore-<iphone|ipad>-<NN>-<name>.png` (iPad in landscape), `screen-ipad-portrait-<name>.png` to check portrait, plus `iap-review.png` (the purchase screen without a frame) on iPhone.
 /// The App Store screenshots follow the test language (`-testLanguage ja` or `en`); in English the purchase screen
 /// shows SNAPSHOT_PRICE, the US price read from App Store Connect (tools/asc_price.py).
 /// Without SNAPSHOT_DIR the test does nothing.
@@ -31,9 +31,11 @@ import UIKit
         session?.locale = Locale(identifier: english ? "en_US" : "ja_JP")
 
         let scene = try #require(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
-        let size = scene.coordinateSpace.bounds.size
         let scale = scene.screen.scale
         let device = scene.traitCollection.userInterfaceIdiom == .pad ? "ipad" : "iphone"
+        // The iPad screenshots are landscape; portrait is captured at the end, only to check the layout.
+        if device == "ipad" { try await rotate(scene, landscape: true) }
+        let size = scene.coordinateSpace.bounds.size
         let container = try SampleHistory.make(english: english)
         let defaults = try #require(UserDefaults(suiteName: "appstore-\(UUID().uuidString)"))
         let settings = AppSettings(defaults: defaults)
@@ -112,6 +114,14 @@ import UIKit
             let file = String(format: "appstore-%@-%02d-%@.png", device, index + 1, shot.name)
             try #require(image.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent(file))
         }
+        if device == "ipad" {
+            try await rotate(scene, landscape: false)
+            for shot in shots {
+                let screen = try await render(shot.view.environment(settings).modelContainer(container),
+                                              size: scene.coordinateSpace.bounds.size, scale: scale, in: scene)
+                try #require(screen.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-ipad-portrait-\(shot.name).png"))
+            }
+        }
         try "device: \(device) size: \(size) scale: \(scale) sandbox price: \(store.product?.displayPrice ?? "none")"
             .write(toFile: directory + "/diagnostics-appstore-\(device).txt", atomically: true, encoding: .utf8)
     }
@@ -152,6 +162,19 @@ import UIKit
             let data = try #require(image.pngData())
             try data.write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-duo-\(display)-\(name).png"))
         }
+    }
+
+    /// Turns the scene itself, so safe areas and layout are the ones of a real iPad held sideways.
+    private func rotate(_ scene: UIWindowScene, landscape: Bool) async throws {
+        func isTurned() -> Bool {
+            let bounds = scene.coordinateSpace.bounds
+            return (bounds.width > bounds.height) == landscape
+        }
+        scene.requestGeometryUpdate(.iOS(interfaceOrientations: landscape ? .landscapeRight : .portrait))
+        for _ in 0..<40 where !isTurned() {
+            try await Task.sleep(for: .milliseconds(250))
+        }
+        try #require(isTurned(), "the iPad did not turn (landscape: \(landscape))")
     }
 
     private func render(_ view: some View, size: CGSize, scale: CGFloat, in scene: UIWindowScene) async throws -> UIImage {
