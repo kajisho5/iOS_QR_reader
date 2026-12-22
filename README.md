@@ -62,8 +62,8 @@ Mac なしで GitHub Actions からビルド・署名・TestFlight 送信を行�
 |---|---|---|
 | `project.yml` | `PRODUCT_BUNDLE_IDENTIFIER` | `com.seventhwell.seijitsuqr` |
 | `SeijitsuQR/App/AppConstants.swift` | `proProductID`（非消耗型 IAP の商品 ID） | `com.seventhwell.seijitsuqr.pro` |
-| `SeijitsuQR/App/AppConstants.swift` | `privacyPolicyURL` | `https://seijitsuqr.kajisho5.workers.dev/privacy/`（公開済み。`site/`） |
-| `SeijitsuQR/App/AppConstants.swift` | `termsOfUseURL` | `https://seijitsuqr.kajisho5.workers.dev/terms/`（公開済み。`site/`） |
+| `SeijitsuQR/App/AppConstants.swift` | `privacyPolicyURL` | `https://seijitsuqr.seventh-well.com/privacy/`（公開済み。`site/`） |
+| `SeijitsuQR/App/AppConstants.swift` | `termsOfUseURL` | `https://seijitsuqr.seventh-well.com/terms/`（公開済み。`site/`） |
 | `SeijitsuQR/Resources/Assets.xcassets/AppIcon.appiconset` | アプリアイコン（Default / Dark / Tinted） | fresnel で作成済み。元データと作り直し手順は `docs/design/icon/` |
 
 ## 公開サイト（プライバシーポリシー・利用規約・サポート）
@@ -72,16 +72,17 @@ Mac なしで GitHub Actions からビルド・署名・TestFlight 送信を行�
 
 | ページ | URL | App Store Connect の項目 |
 |---|---|---|
-| トップ | https://seijitsuqr.kajisho5.workers.dev/ | マーケティング URL（任意） |
-| プライバシーポリシー | https://seijitsuqr.kajisho5.workers.dev/privacy/ | プライバシーポリシー URL（必須） |
-| 利用規約 | https://seijitsuqr.kajisho5.workers.dev/terms/ | — |
-| サポート | https://seijitsuqr.kajisho5.workers.dev/support/ | サポート URL（必須） |
+| トップ | https://seijitsuqr.seventh-well.com/ | マーケティング URL（任意） |
+| プライバシーポリシー | https://seijitsuqr.seventh-well.com/privacy/ | プライバシーポリシー URL（必須） |
+| 利用規約 | https://seijitsuqr.seventh-well.com/terms/ | — |
+| サポート | https://seijitsuqr.seventh-well.com/support/ | サポート URL（必須） |
 
 - 本文は `site/src/content/`（`privacy.ts` / `terms.ts` / `faq.ts` / `site.ts`）。改定したら `enactedOn` / `updatedOn` を更新する。
 - 問い合わせ先メールアドレスは `site.ts` の `contactEmail`。App Store 公開後は `appStoreURL` を入れると「App Store でダウンロード」に変わる。
 - 確認とデプロイ: `cd site && npm ci && npm run build`（CI でも PR ごとにビルド）→ `npx wrangler deploy`（`CLOUDFLARE_API_TOKEN` が必要）。
   - クラウドの Claude Code セッションでは、環境変数 `CLOUDFLARE_API_TOKEN` が最初から入っているので、そのまま `npx wrangler deploy` できる。main にマージしても自動では公開されないので、`site/` を変えたら毎回デプロイする。
   - デプロイの記録：2026-12-14 に 1.4 の英語ページ（/en/）を公開（Version ID 046360ca）。同日、Next.js 16.5.1 に上げて再デプロイ（6adede98）。
+  - 2026-12-22 に `seijitsuqr.seventh-well.com`（Workers の Custom Domain）へ移した。古い workers.dev のアドレスは `site/worker.js` が同じページへ転送する。1.4.0 までのアプリが開くので消さない。
 
 ## App Store の掲載情報（API で管理）
 

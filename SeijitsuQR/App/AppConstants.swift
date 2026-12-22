@@ -4,7 +4,7 @@ import Foundation
 enum AppConstants {
     /// Non-consumable in-app purchase registered in App Store Connect.
     static let proProductID = "com.seventhwell.seijitsuqr.pro"
-    static let siteURL = "https://seijitsuqr.kajisho5.workers.dev"
+    static let siteURL = "https://seijitsuqr.seventh-well.com"
 
     /// The site's pages in the language the app is shown in: Japanese at the root, English under /en/
     /// (docs/DESIGN_1.4.md §5).
