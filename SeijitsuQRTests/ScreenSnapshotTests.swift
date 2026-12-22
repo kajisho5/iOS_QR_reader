@@ -34,8 +34,10 @@ import UIKit
         let scale = scene.screen.scale
         let device = scene.traitCollection.userInterfaceIdiom == .pad ? "ipad" : "iphone"
         // The iPad screenshots are landscape; portrait is captured at the end, only to check the layout.
-        if device == "ipad" { try await rotate(scene, landscape: true) }
-        let size = scene.coordinateSpace.bounds.size
+        // iPadOS ignores orientation requests from a resizable app, so the window is made landscape, not the device.
+        let screenSize = scene.coordinateSpace.bounds.size
+        let (short, long) = (min(screenSize.width, screenSize.height), max(screenSize.width, screenSize.height))
+        let size = device == "ipad" ? CGSize(width: long, height: short) : screenSize
         let container = try SampleHistory.make(english: english)
         let defaults = try #require(UserDefaults(suiteName: "appstore-\(UUID().uuidString)"))
         let settings = AppSettings(defaults: defaults)
@@ -115,10 +117,9 @@ import UIKit
             try #require(image.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent(file))
         }
         if device == "ipad" {
-            try await rotate(scene, landscape: false)
             for shot in shots {
                 let screen = try await render(shot.view.environment(settings).modelContainer(container),
-                                              size: scene.coordinateSpace.bounds.size, scale: scale, in: scene)
+                                              size: CGSize(width: short, height: long), scale: scale, in: scene)
                 try #require(screen.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-ipad-portrait-\(shot.name).png"))
             }
         }
@@ -164,19 +165,6 @@ import UIKit
         }
     }
 
-    /// Turns the scene itself, so safe areas and layout are the ones of a real iPad held sideways.
-    private func rotate(_ scene: UIWindowScene, landscape: Bool) async throws {
-        func isTurned() -> Bool {
-            let bounds = scene.coordinateSpace.bounds
-            return (bounds.width > bounds.height) == landscape
-        }
-        scene.requestGeometryUpdate(.iOS(interfaceOrientations: landscape ? .landscapeRight : .portrait))
-        for _ in 0..<40 where !isTurned() {
-            try await Task.sleep(for: .milliseconds(250))
-        }
-        try #require(isTurned(), "the iPad did not turn (landscape: \(landscape))")
-    }
-
     private func render(_ view: some View, size: CGSize, scale: CGFloat, in scene: UIWindowScene) async throws -> UIImage {
         let window = UIWindow(windowScene: scene)
         window.frame = CGRect(origin: .zero, size: size)
@@ -187,6 +175,7 @@ import UIKit
             try await Task.sleep(for: .milliseconds(250))
             window.layoutIfNeeded()
         }
+        try #require(window.bounds.size == size, "the window is \(window.bounds.size), not \(size)")
         let format = UIGraphicsImageRendererFormat()
         format.scale = scale
         let image = UIGraphicsImageRenderer(bounds: window.bounds, format: format).image { _ in
