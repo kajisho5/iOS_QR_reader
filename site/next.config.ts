@@ -6,6 +6,8 @@ const config: NextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   poweredByHeader: false,
+  // With a root layout per language, global-not-found.tsx is the documented place for the 404 page. Still experimental in Next.js 16.
+  experimental: { globalNotFound: true },
 };
 
 export default config;

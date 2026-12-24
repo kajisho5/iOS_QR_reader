@@ -56,34 +56,18 @@ site/
 ├── tsconfig.json
 ├── postcss.config.mjs
 ├── wrangler.jsonc          # name, assets.directory: "./out", not_found_handling: "404-page"
-├── public/
-│   ├── icon.png            # docs/design/icon/preview.png から書き出した 512px
-│   └── apple-touch-icon.png
+├── scripts/check.mjs       # 組み立てたページの点検（npm run build の最後に動く）
+├── public/                 # app-icon.png、apple-touch-icon.png、og/（共有用の画像）、screens/（アプリの画面）
 └── src/
     ├── app/
-    │   ├── layout.tsx       # <html lang="ja">、共通メタデータ、SiteHeader / SiteFooter
-    │   ├── globals.css      # Tailwind とデザイントークン
-    │   ├── page.tsx         # トップ
-    │   ├── privacy/page.tsx
-    │   ├── terms/page.tsx
-    │   ├── support/page.tsx
-    │   └── not-found.tsx
-    ├── components/
-    │   ├── SiteHeader.tsx
-    │   ├── SiteFooter.tsx
-    │   ├── Hero.tsx
-    │   ├── PromiseCards.tsx
-    │   ├── FeatureList.tsx
-    │   ├── PriceCard.tsx
-    │   ├── LegalDocument.tsx  # 見出し・目次・本文ブロックを描画
-    │   ├── TableOfContents.tsx
-    │   ├── FaqList.tsx        # <details> で開閉する（JS 不要）
-    │   └── ContactCard.tsx
-    └── content/
-        ├── site.ts            # アプリ名、提供者名、問い合わせ先、価格、各 URL
-        ├── privacy.ts         # LegalDoc
-        ├── terms.ts           # LegalDoc
-        └── faq.ts             # FaqItem[]
+    │   ├── (ja)/            # 日本語のページ。layout.tsx が <html lang="ja">
+    │   ├── (en)/en/         # 英語のページ。(en)/layout.tsx が <html lang="en">
+    │   ├── global-not-found.tsx  # 404
+    │   ├── robots.ts / sitemap.ts
+    │   ├── icon.png         # ブラウザのタブのアイコン
+    │   └── globals.css      # Tailwind とデザイントークン
+    ├── components/          # RootDocument（土台）、Pages（ページの組み立てと <head> の情報）、Screens（画面の紹介）ほか
+    └── content/             # site.ts、screens.ts、privacy.ts、terms.ts、faq.ts
 ```
 
 ## 5. データ構造と状態
@@ -205,4 +189,7 @@ type SiteInfo = {
 | 問い合わせ先 | `info@seventh-well.com`（`site.ts` の `contactEmail`）。空にするとサポートページにアドレスを出さない |
 | アイコン | `public/app-icon.png`（520px、角丸済み）。ファビコンは `src/app/icon.png`（Next.js が `/icon.png` として出力） |
 | Pro の説明文 | デスクトップで 1 文字だけ改行されないよう「すべての種類の作成」を「全種類の作成」に短縮 |
-| CI | `.github/workflows/site.yml` で、`site/` を変更した PR ごとに型チェックとビルドを行う。デプロイは手動（`npx wrangler deploy`） |
+| CI | `.github/workflows/site.yml` で、`site/` を変更した PR ごとに型チェックとビルドを行う。公開は手動（Actions の deploy-site。2026-12-24 から。鍵は kajisho5/tower が入れる） |
+| 言語ごとの土台 | 英語のページまで `<html lang="ja">` になっていたので、`src/app/(ja)/layout.tsx` と `src/app/(en)/layout.tsx` に分けた（2026-12-24）。404 は、この分け方のときに Next.js の公式ドキュメントが案内している `global-not-found.tsx` に置く。Next.js 16 ではまだ試験的な機能なので、Next.js を上げるときに確かめる |
+| 画面の紹介 | トップの「3つの約束」の下に実際の画面を並べる（`content/screens.ts`）。日本語は 4 枚、英語は 3 枚（Wi-Fi の英語の画面がないため） |
+| 検索と共有 | ページごとに、正規アドレス・日英の対応・共有用の画像・App Store の案内を出す。トップにはアプリの構造化データも入れる（`components/Pages.tsx`） |
