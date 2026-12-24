@@ -5,7 +5,7 @@ export const site = {
   // Set the public support address here. The support page shows the contact card only when this is set.
   contactEmail: "info@seventh-well.com" as string,
   appStoreURL: "https://apps.apple.com/app/id6826481822" as string,
-  url: "https://seijitsuqr.kajisho5.workers.dev",
+  url: "https://seijitsuqr.seventh-well.com",
   year: 2026,
 } as const;
 

@@ -1,9 +1,15 @@
 {
-  // Static site only (no Worker script): https://seijitsuqr.kajisho5.workers.dev
+  // Static site: https://seijitsuqr.seventh-well.com
   "name": "seijitsuqr",
   "compatibility_date": "2026-10-01",
+  "main": "./worker.js",
+  "routes": [{ "pattern": "seijitsuqr.seventh-well.com", "custom_domain": true }],
+  // Kept on: versions of the app up to 1.4.0 open the old workers.dev address (worker.js redirects it).
+  "workers_dev": true,
   "assets": {
     "directory": "./out",
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "not_found_handling": "404-page"
   }
 }

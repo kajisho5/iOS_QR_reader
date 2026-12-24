@@ -1,0 +1,22 @@
+# 公開サイト（site/）を https://seijitsuqr.seventh-well.com に出す。Actions から手動で動かす。
+# main に入れても自動では公開しない（新しいバージョンの文面は、App Store での公開に合わせて出すため）。
+# 鍵は kajisho5/tower が入れる（tower の projects/iOS_QR_reader.toml）。
+name: deploy-site
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: deploy-site
+
+jobs:
+  deploy:
+    uses: kajisho5/tower/.github/workflows/deploy-workers.yml@main
+    with:
+      working-directory: site
+      build-command: npm run build
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
