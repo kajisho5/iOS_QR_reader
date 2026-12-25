@@ -10,11 +10,11 @@
     "render:search:en": "remotion render SearchEn out/search-en-3840x2560.mp4 --codec h264 --pixel-format yuv420p --crf 16"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.538",
-    "@remotion/motion-blur": "4.0.538",
+    "@remotion/cli": "4.0.551",
+    "@remotion/motion-blur": "4.0.551",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.538"
+    "remotion": "4.0.551"
   },
   "devDependencies": {
     "@types/react": "19.3.0",
