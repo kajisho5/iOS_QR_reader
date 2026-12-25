@@ -46,8 +46,8 @@ struct LocalizationTests {
 
 struct SiteLinkTests {
     @Test func linksFollowTheAppLanguage() {
-        #expect(AppConstants.page("privacy", language: "ja").absoluteString == "https://seijitsuqr.kajisho5.workers.dev/privacy/")
-        #expect(AppConstants.page("terms", language: "en").absoluteString == "https://seijitsuqr.kajisho5.workers.dev/en/terms/")
-        #expect(AppConstants.page("privacy", language: nil).absoluteString == "https://seijitsuqr.kajisho5.workers.dev/en/privacy/")
+        #expect(AppConstants.page("privacy", language: "ja").absoluteString == "https://seijitsuqr.seventh-well.com/privacy/")
+        #expect(AppConstants.page("terms", language: "en").absoluteString == "https://seijitsuqr.seventh-well.com/en/terms/")
+        #expect(AppConstants.page("privacy", language: nil).absoluteString == "https://seijitsuqr.seventh-well.com/en/privacy/")
     }
 }

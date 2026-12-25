@@ -2,6 +2,11 @@ import Foundation
 
 /// A value snapshot of one history record, used for searching and exporting off the main actor.
 struct HistoryEntry: Equatable, Sendable {
+    struct Tag: Equatable, Sendable {
+        var id: UUID
+        var name: String
+    }
+
     var content: String
     var kind: PayloadKind
     var symbology: CodeSymbology?
@@ -9,15 +14,17 @@ struct HistoryEntry: Equatable, Sendable {
     var createdAt: Date
     var isFavorite: Bool
     var note: String? = nil
+    var tags: [Tag] = []
 }
 
-/// Filters history by free text (content, kind name, date, note) plus kind and favorites.
+/// Filters history by free text (content, kind name, date, note, tags) plus kind, favorites and one tag.
 struct HistoryQuery: Equatable, Sendable {
     var text = ""
     var kind: PayloadKind?
     var favoritesOnly = false
+    var tagID: UUID?
 
-    var isFiltering: Bool { !normalizedText.isEmpty || kind != nil || favoritesOnly }
+    var isFiltering: Bool { !normalizedText.isEmpty || kind != nil || favoritesOnly || tagID != nil }
 
     var normalizedText: String { text.trimmingCharacters(in: .whitespacesAndNewlines) }
 
@@ -27,9 +34,10 @@ struct HistoryQuery: Equatable, Sendable {
     func matches(_ entry: HistoryEntry, kindTitle: String, dateTexts: [String]) -> Bool {
         if favoritesOnly && !entry.isFavorite { return false }
         if let kind, entry.kind != kind { return false }
+        if let tagID, !entry.tags.contains(where: { $0.id == tagID }) { return false }
         let needle = normalizedText
         guard !needle.isEmpty else { return true }
-        let haystacks = [entry.content, kindTitle] + dateTexts + [entry.note].compactMap { $0 }
+        let haystacks = [entry.content, kindTitle] + dateTexts + [entry.note].compactMap { $0 } + entry.tags.map(\.name)
         return haystacks.contains { $0.localizedStandardContains(needle) }
     }
 }

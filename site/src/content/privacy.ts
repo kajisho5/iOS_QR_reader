@@ -5,7 +5,7 @@ const ja: LegalDoc = {
   title: "プライバシーポリシー",
   description: "誠実QRリーダーは利用者の情報を収集しません。端末の中だけで扱う情報とアクセス権限について説明します。",
   enactedOn: "2026-10-24",
-  updatedOn: "2026-12-14",
+  updatedOn: "2026-12-22",
   lead: "本アプリは利用者の情報を収集しません。開発者のサーバーへ情報を送る仕組みもありません。",
   sections: [
     {
@@ -22,7 +22,7 @@ const ja: LegalDoc = {
           items: [
             "カメラの映像：コードを読み取るためだけに使い、保存も送信もしません。",
             "写真から読み取るときや、共有・貼り付けで渡された画像：端末内で解析するだけで、保存も送信もしません。写真ライブラリ全体へのアクセス権限は求めません。",
-            "読み取り・作成の履歴（メモを含む）と設定：端末内に保存します。アプリから個別または全件を削除でき、アプリを削除するとすべて消えます。",
+            "読み取り・作成の履歴（メモとタグを含む）と設定：端末内に保存します。アプリから個別または全件を削除でき、アプリを削除するとすべて消えます。",
             "ウィジェットと Apple Watch に表示するお気に入り：選んだものだけを、同じ端末のウィジェット、またはペアリングした Apple Watch に渡します。インターネットのサーバーには送りません。",
           ],
         },
@@ -87,7 +87,7 @@ const en: LegalDoc = {
   title: "Privacy Policy",
   description: "Honest QR Reader collects no information about you. This page explains what stays on your device and which permissions the app uses.",
   enactedOn: "2026-10-24",
-  updatedOn: "2026-12-14",
+  updatedOn: "2026-12-22",
   lead: "This app collects no information about you. It has no way to send information to the developer's servers.",
   sections: [
     {
@@ -104,7 +104,7 @@ const en: LegalDoc = {
           items: [
             "Camera images: used only to read codes. They are never saved or sent.",
             "Images you choose from Photos, share or paste: analyzed on the device only. They are never saved or sent. The app does not ask for access to your whole photo library.",
-            "History of scanned and created codes (including notes) and settings: saved on your device. You can delete items one by one or all at once, and deleting the app removes everything.",
+            "History of scanned and created codes (including notes and tags) and settings: saved on your device. You can delete items one by one or all at once, and deleting the app removes everything.",
             "Favorites shown in the widget and on Apple Watch: only the ones you choose are passed to the widget on the same device or to your paired Apple Watch. They are never sent to an internet server.",
           ],
         },

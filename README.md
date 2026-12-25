@@ -62,8 +62,8 @@ Mac なしで GitHub Actions からビルド・署名・TestFlight 送信を行�
 |---|---|---|
 | `project.yml` | `PRODUCT_BUNDLE_IDENTIFIER` | `com.seventhwell.seijitsuqr` |
 | `SeijitsuQR/App/AppConstants.swift` | `proProductID`（非消耗型 IAP の商品 ID） | `com.seventhwell.seijitsuqr.pro` |
-| `SeijitsuQR/App/AppConstants.swift` | `privacyPolicyURL` | `https://seijitsuqr.kajisho5.workers.dev/privacy/`（公開済み。`site/`） |
-| `SeijitsuQR/App/AppConstants.swift` | `termsOfUseURL` | `https://seijitsuqr.kajisho5.workers.dev/terms/`（公開済み。`site/`） |
+| `SeijitsuQR/App/AppConstants.swift` | `privacyPolicyURL` | `https://seijitsuqr.seventh-well.com/privacy/`（公開済み。`site/`） |
+| `SeijitsuQR/App/AppConstants.swift` | `termsOfUseURL` | `https://seijitsuqr.seventh-well.com/terms/`（公開済み。`site/`） |
 | `SeijitsuQR/Resources/Assets.xcassets/AppIcon.appiconset` | アプリアイコン（Default / Dark / Tinted） | fresnel で作成済み。元データと作り直し手順は `docs/design/icon/` |
 
 ## 公開サイト（プライバシーポリシー・利用規約・サポート）

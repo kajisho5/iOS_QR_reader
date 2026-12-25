@@ -14,10 +14,13 @@ struct HistoryView: View {
     @Environment(HistoryLock.self) private var lock: HistoryLock?
 
     @Query(sort: \ScanRecord.createdAt, order: .reverse) private var records: [ScanRecord]
+    @Query(sort: \HistoryTag.sortOrder) private var tags: [HistoryTag]
 
     @State private var query = HistoryQuery()
     @State private var selection: PersistentIdentifier?
     @State private var isConfirmingDeleteAll = false
+    @State private var isEditingTags = false
+    @State private var recordToTag: ScanRecord?
 
     /// `initialSelection` opens a record's detail right away (used by the App Store screenshot test).
     init(initialSelection: PersistentIdentifier? = nil) {
@@ -55,6 +58,12 @@ struct HistoryView: View {
             // ⌘F with no history: there is no search field to activate.
             if presented, records.isEmpty { isSearchPresented.wrappedValue = false }
         }
+        .onChange(of: tags.map(\.id)) { _, ids in
+            // The tag being filtered by was deleted.
+            if let id = query.tagID, !ids.contains(id) { query.tagID = nil }
+        }
+        .sheet(isPresented: $isEditingTags) { TagEditorView() }
+        .sheet(item: $recordToTag) { TagPickerView(record: $0) }
         .confirmationDialog(L10n.historyDeleteAllTitle, isPresented: $isConfirmingDeleteAll, titleVisibility: .visible) {
             Button(L10n.historyDeleteAll, role: .destructive, action: deleteAll)
             Button(L10n.commonCancel, role: .cancel) {}
@@ -83,6 +92,13 @@ struct HistoryView: View {
                     HistoryFilterBar(query: $query)
                         .listRowInsets(EdgeInsets(top: 4, leading: 0, bottom: 4, trailing: 0))
                         .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
+                    if !tags.isEmpty {
+                        TagFilterBar(tags: tags, query: $query) { isEditingTags = true }
+                            .listRowInsets(EdgeInsets(top: 0, leading: 0, bottom: 0, trailing: 0))
+                            .listRowBackground(Color.clear)
+                            .listRowSeparator(.hidden)
+                    }
                     if !isPro {
                         Button { requestPro(.unlimitedHistory) } label: {
                             FreePlanBanner(count: records.count)
@@ -92,6 +108,7 @@ struct HistoryView: View {
                         .hoverEffect(.highlight)
                         .listRowInsets(EdgeInsets(top: 4, leading: 0, bottom: 4, trailing: 0))
                         .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
                     }
                 }
                 ForEach(sections) { section in
@@ -119,6 +136,11 @@ struct HistoryView: View {
                                     toggleFavorite(record)
                                 } label: {
                                     Label(record.isFavorite ? L10n.resultFavoriteRemove : L10n.resultFavoriteAdd, systemImage: record.isFavorite ? "star.slash" : "star")
+                                }
+                                Button {
+                                    recordToTag = record
+                                } label: {
+                                    Label(L10n.tagsPickTitle, systemImage: "tag")
                                 }
                                 Button {
                                     UIPasteboard.general.string = record.content
@@ -225,7 +247,8 @@ struct HistoryView: View {
 
     private func deleteAll() {
         selection = nil
-        try? modelContext.delete(model: ScanRecord.self)
+        // One by one, not a batch delete: a batch skips the links between records and tags. Tags are kept.
+        for record in records { modelContext.delete(record) }
         try? modelContext.save()
     }
 
@@ -237,7 +260,8 @@ struct HistoryView: View {
 
 extension ScanRecord {
     var entry: HistoryEntry {
-        HistoryEntry(content: content, kind: kind, symbology: symbology, source: source, createdAt: createdAt, isFavorite: isFavorite, note: trimmedNote)
+        HistoryEntry(content: content, kind: kind, symbology: symbology, source: source, createdAt: createdAt, isFavorite: isFavorite, note: trimmedNote,
+                     tags: sortedTags.map { .init(id: $0.id, name: $0.name) })
     }
 }
 

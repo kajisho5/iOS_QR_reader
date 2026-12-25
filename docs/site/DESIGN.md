@@ -1,7 +1,7 @@
 # 誠実QRリーダー 公開サイト 設計書（Step 1）
 
 > ステータス: **確定・実装済み（2026-10-24）**。§9 は 1〜3 を推奨案で確定（提供者 seventhwell、URL は workers.dev）。問い合わせ先は info@seventh-well.com。
-> 公開中: https://seijitsuqr.kajisho5.workers.dev
+> 公開中: https://seijitsuqr.seventh-well.com
 > デザイン: `docs/site/01_mobile.svg`（スマートフォン幅 390pt：トップ・プライバシーポリシー・サポート・ダークモード）と `docs/site/02_desktop.svg`（1280px：トップ・プライバシーポリシー）。生成元は `docs/site/src/pages.js`（`node docs/site/src/pages.js`）。
 
 ## 1. 目的と要件
@@ -175,7 +175,7 @@ type SiteInfo = {
 1. **提供者の表示名**: フッターと各ページに出す名前。案：「seventhwell」（Bundle ID の組織名）
 2. **問い合わせ先メールアドレス**: サポートページで公開する。Apple はサポート URL から連絡先にたどり着けることを求めている。問い合わせ専用のアドレスを推奨。
 3. **URL（ドメイン）**:
-   - A. `https://seijitsuqr.kajisho5.workers.dev`（追加設定なし。推奨）
+   - A. `https://seijitsuqr.kajisho5.workers.dev`（追加設定なし。推奨。2026-12-22 に seventh-well.com へ移した）
    - B. アカウントにある `sw-ars.com` のサブドメイン（例 `seijitsuqr.sw-ars.com`）
    - C. 別のドメイン
 4. **制定日**: 案「2026 年 11 月 1 日」（公開日に合わせてもよい）

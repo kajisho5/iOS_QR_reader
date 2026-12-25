@@ -12,7 +12,7 @@ struct StoreFrame: View {
     let subline: String
     let screen: UIImage
     let device: Device
-    /// The frame's size in points: the simulator's screen (440x956 on the 6.9" iPhone, 1032x1376 on the 13" iPad).
+    /// The frame's size in points: the simulator's screen (440x956 on the 6.9" iPhone, 1376x1032 on the 13" iPad, held sideways).
     let size: CGSize
 
     /// Sizes in points on the design canvas (SCREENSHOTS.md §4), scaled to `size.width`.
@@ -41,10 +41,11 @@ struct StoreFrame: View {
                     headlineSize: 34, headlineLineSpacing: 2, sublineSize: 15.5, sublineLineSpacing: 2,
                     textTop: 58, textGap: 14, sideMargin: 20)
         case .ipad:
-            Metrics(canvasWidth: 1032, screenWidth: 836, screenTop: 214, cornerRadius: 15, bezel: 14,
+            // Landscape: 1376x1032.
+            Metrics(canvasWidth: 1376, screenWidth: 1040, screenTop: 200, cornerRadius: 15, bezel: 14,
                     island: nil, islandTop: 0,
                     headlineSize: 52, headlineLineSpacing: 4, sublineSize: 24, sublineLineSpacing: 4,
-                    textTop: 64, textGap: 16, sideMargin: 40)
+                    textTop: 46, textGap: 12, sideMargin: 40)
         }
     }
 

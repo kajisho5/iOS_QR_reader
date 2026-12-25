@@ -26,6 +26,7 @@ struct CSVExporter: Sendable {
                 labels.sourceTitle(entry.source),
                 entry.isFavorite ? labels.favoriteYes : labels.favoriteNo,
                 entry.note ?? "",
+                entry.tags.map(\.name).joined(separator: ";"),
             ]
             lines.append(fields.map(Self.escape).joined(separator: ","))
         }

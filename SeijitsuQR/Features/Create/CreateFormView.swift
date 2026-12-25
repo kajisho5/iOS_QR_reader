@@ -68,6 +68,8 @@ struct CreateFormView: View {
                 inputForm
             }
         }
+        // Fills the area behind the navigation bar, which the side-by-side layout does not scroll under.
+        .background { Color(.systemGroupedBackground).ignoresSafeArea() }
         .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
         .navigationTitle(kind.title)
         .navigationBarTitleDisplayMode(.inline)
@@ -147,7 +149,8 @@ struct CreateFormView: View {
         .background {
             Color(.systemGroupedBackground).ignoresSafeArea(edges: .horizontal)
         }
-        .overlay(alignment: .top) { Divider() }
+        // In the VStack the line stays horizontal; directly inside the side-by-side HStack a Divider turns vertical.
+        .overlay(alignment: .top) { VStack(spacing: 0) { Divider() } }
     }
 
     @ViewBuilder

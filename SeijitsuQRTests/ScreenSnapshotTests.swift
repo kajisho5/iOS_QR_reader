@@ -11,7 +11,7 @@ import UIKit
 /// real size, scale and traits with no size class overrides, and names the files after that display:
 /// `screen-duo-<outer|inner>-<tab>.png`. With SNAPSHOT_PROFILE=appstore it captures the App Store screenshots
 /// at the simulator's native resolution, each screen framed with its headline (StoreFrame):
-/// `appstore-<iphone|ipad>-<NN>-<name>.png`, plus `iap-review.png` (the purchase screen without a frame) on iPhone.
+/// `appstore-<iphone|ipad>-<NN>-<name>.png` (iPad in landscape), `screen-ipad-portrait-<name>.png` to check portrait, plus `iap-review.png` (the purchase screen without a frame) on iPhone.
 /// The App Store screenshots follow the test language (`-testLanguage ja` or `en`); in English the purchase screen
 /// shows SNAPSHOT_PRICE, the US price read from App Store Connect (tools/asc_price.py).
 /// Without SNAPSHOT_DIR the test does nothing.
@@ -31,9 +31,13 @@ import UIKit
         session?.locale = Locale(identifier: english ? "en_US" : "ja_JP")
 
         let scene = try #require(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
-        let size = scene.coordinateSpace.bounds.size
         let scale = scene.screen.scale
         let device = scene.traitCollection.userInterfaceIdiom == .pad ? "ipad" : "iphone"
+        // The iPad screenshots are landscape; portrait is captured at the end, only to check the layout.
+        // iPadOS ignores orientation requests from a resizable app, so the window is made landscape, not the device.
+        let screenSize = scene.coordinateSpace.bounds.size
+        let (short, long) = (min(screenSize.width, screenSize.height), max(screenSize.width, screenSize.height))
+        let size = device == "ipad" ? CGSize(width: long, height: short) : screenSize
         let container = try SampleHistory.make(english: english)
         let defaults = try #require(UserDefaults(suiteName: "appstore-\(UUID().uuidString)"))
         let settings = AppSettings(defaults: defaults)
@@ -112,6 +116,13 @@ import UIKit
             let file = String(format: "appstore-%@-%02d-%@.png", device, index + 1, shot.name)
             try #require(image.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent(file))
         }
+        if device == "ipad" {
+            for shot in shots {
+                let screen = try await render(shot.view.environment(settings).modelContainer(container),
+                                              size: CGSize(width: short, height: long), scale: scale, in: scene)
+                try #require(screen.pngData()).write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-ipad-portrait-\(shot.name).png"))
+            }
+        }
         try "device: \(device) size: \(size) scale: \(scale) sandbox price: \(store.product?.displayPrice ?? "none")"
             .write(toFile: directory + "/diagnostics-appstore-\(device).txt", atomically: true, encoding: .utf8)
     }
@@ -137,13 +148,20 @@ import UIKit
         let defaults = try #require(UserDefaults(suiteName: "snapshots-\(UUID().uuidString)"))
         let settings = AppSettings(defaults: defaults)
 
-        for tab in AppTab.allCases {
-            let view = RootView(initialTab: tab)
+        let wifi = try #require(try container.mainContext.fetch(FetchDescriptor<ScanRecord>()).first(where: { $0.kind == .wifi }))
+        var views = AppTab.allCases.map { ($0.snapshotName, AnyView(RootView(initialTab: $0))) }
+        views += [
+            ("tags-detail", AnyView(HistoryView(initialSelection: wifi.persistentModelID).environment(ProStore()))),
+            ("tags-pick", AnyView(TagPickerView(record: wifi))),
+            ("tags-edit", AnyView(TagEditorView())),
+        ]
+        for (name, content) in views {
+            let view = content
                 .environment(settings)
                 .modelContainer(container)
             let image = try await render(view, size: bounds, scale: scene.screen.scale, in: scene)
             let data = try #require(image.pngData())
-            try data.write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-duo-\(display)-\(tab.snapshotName).png"))
+            try data.write(to: URL(fileURLWithPath: directory).appendingPathComponent("screen-duo-\(display)-\(name).png"))
         }
     }
 
@@ -157,6 +175,7 @@ import UIKit
             try await Task.sleep(for: .milliseconds(250))
             window.layoutIfNeeded()
         }
+        try #require(window.bounds.size == size, "the window is \(window.bounds.size), not \(size)")
         let format = UIGraphicsImageRendererFormat()
         format.scale = scale
         let image = UIGraphicsImageRenderer(bounds: window.bounds, format: format).image { _ in
@@ -212,8 +231,12 @@ private enum SampleHistory {
             RecordDraft(content: "https://example.org/menu/lunch", kind: .url, symbology: .qr, source: .photo, createdAt: now.addingTimeInterval(-180_000)),
             RecordDraft(content: "9784000000000", kind: .text, symbology: .ean13, source: .camera, createdAt: now.addingTimeInterval(-260_000)),
         ]
-        for draft in drafts {
-            try recorder.record(draft, isPro: true)
+        let store = TagStore(context: container.mainContext)
+        let tags = try (english ? ["Shops", "Work", "Home"] : ["店", "仕事", "家"]).map { try store.add($0) }
+        let tagsByIndex: [Int: [HistoryTag]] = [0: [tags[0]], 1: [tags[0], tags[1]], 3: [tags[1]], 5: [tags[0]]]
+        for (index, draft) in drafts.enumerated() {
+            let record = try recorder.record(draft, isPro: true)
+            for tag in tagsByIndex[index] ?? [] { try store.toggle(tag, on: record) }
         }
         return container
     }
